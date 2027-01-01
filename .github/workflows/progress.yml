@@ -1,0 +1,31 @@
+# Hands the progress on to bytematch.dev, which reads the artifact <version>_report of each successful push run on main.
+# Nothing is compared here, because the game isn't in the repository: tools/progress_report.py makes the report from
+# the lists in config/, and tools/compare.py, named.py and emitted.py prove them on a computer that has the game.
+name: progress
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Make the report
+        run: |
+          python3 tools/status_chart.py --check
+          python3 tools/progress_report.py build/progress/report.json
+          version=$(python3 tools/progress_report.py --version)
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.VERSION }}_report
+          path: build/progress/report.json
+          if-no-files-found: error

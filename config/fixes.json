@@ -1,0 +1,476 @@
+{
+  "aligned": [],
+  "friends": {},
+  "inside": {
+    "Academy::VOTable": [
+      "typedef struct                    // no record of its own. Without a tag the compiler keeps its generated functions local, as in the original",
+      "{",
+      "    std::string m_filename;             // our name: 4 bytes, copied and destroyed like a string",
+      "} Record;"
+    ],
+    "Profile_Space::Profile": [
+      "class Friend;"
+    ]
+  },
+  "bases": {
+    "Frontend::SingItGenericMenu": "Frontend::Menu"
+  },
+  "before": {
+    "Frontend::SkinSelectScreen": {
+      "glScene": [
+        "class Texture : public Resource       // RTTI names Resource. The two arrays in SkinSelectScreen give a 16-byte stride.",
+        "{",
+        "public:",
+        "    Texture();",
+        "    virtual ~Texture();",
+        "    virtual void AddLoadRequests(std::list<Resource::LoadRequest> &) const;",
+        "    virtual void Unload();",
+        "    unsigned int Width() const;       // Both name entry screens convert the result as unsigned.",
+        "    int Height() const;",
+        "",
+        "    unsigned int m_textureRef;          // our name, passed to zoeGlGetTextureWidth",
+        "    std::string m_filename;             // our name, constructed empty",
+        "};"
+      ]
+    }
+  },
+  "classes": {
+    "glScene::Resource": [
+      "virtual ~Resource();"
+    ]
+  },
+  "bare": [
+    "glScene::Component",
+    "glScene::Node",
+    "glScene::NodeGroup",
+    "glScene::Sprite",
+    "glScene::Text",
+    "glScene::Command",
+    "glScene::UserDataResource",
+    "glScene::Factory",
+    "zoeDisk::InputSource",
+    "zoeDisk::ShellFileInputSource",
+    "zoeDisk::AlignedBufferInputSource",
+    "zoeDisk::ArchiveInputSource",
+    "TiXmlNode",
+    "TiXmlElement",
+    "TiXmlDocument",
+    "AnimationInstance",
+    "AnimationSet",
+    "AnimationWrapper",
+    "zoePad::PadManager",
+    "zoeMicrophone::MicrophoneManager"
+  ],
+  "static": [
+    "zoePad::PadManager::",
+    "zoeMicrophone::MicrophoneManager::"
+  ],
+  "returns": {
+    "TiXmlNode::FirstChild": "TiXmlNode *",
+    "TiXmlNode::NextSibling": "TiXmlNode *",
+    "TiXmlElement::Attribute": "const char *",
+    "TiXmlElement::GetText": "const char *",
+    "AnimationInstance::GetDuration": "float",
+    "AnimationInstance::GetCurrentTimeAnim": "float",
+    "AnimationInstance::Update": "void",
+    "AnimationInstance::GetFrame": "void",
+    "AnimationSet::Load": "void",
+    "glScene::Component::Update": "void",
+    "glScene::Component::Render": "void",
+    "glScene::Node::Update": "void",
+    "glScene::Node::Render": "void",
+    "TiXmlDocument::RootElement": "TiXmlElement *",
+    "TiXmlNode::ToElement": "TiXmlElement *",
+    "TiXmlElement::ToElement": "TiXmlElement *",
+    "glScene::Command::IsRunning": "bool",
+    "glScene::Node::SetAlphaFloat": "void"
+  },
+  "members": {
+    "glScene::Component": [
+      [
+        "std::string",
+        "m_name",
+        4
+      ]
+    ],
+    "glScene::Node": [
+      [
+        "zoeMath::vector3",
+        "m_position",
+        16
+      ],
+      [
+        "zoeMath::vector3",
+        "m_rotation",
+        32
+      ],
+      [
+        "zoeMath::vector3",
+        "m_scale",
+        48
+      ],
+      [
+        "unsigned int",
+        "m_color",
+        64
+      ],
+      [
+        "bool",
+        "m_visible",
+        68
+      ],
+      [
+        "zoeMath::Matrix44",
+        "m_worldMatrix",
+        80
+      ]
+    ],
+    "glScene::Text": [
+      [
+        "std::string",
+        "m_text",
+        144
+      ],
+      [
+        "float",
+        "m_size",
+        160
+      ],
+      [
+        "zoeMath::vector3",
+        "m_bounds",
+        176
+      ],
+      [
+        "unsigned int",
+        "m_flags",
+        192
+      ],
+      [
+        "Font *",
+        "m_font",
+        196
+      ]
+    ],
+    "glScene::Texture": [],
+    "glScene::Sprite": [
+      [
+        "Texture *",
+        "m_texture",
+        144
+      ],
+      [
+        "zoeMath::vector3",
+        "m_size",
+        160
+      ]
+    ],
+    "glScene::NodeGroup": [
+      [
+        "std::list<Node *>",
+        "m_children",
+        144
+      ]
+    ]
+  },
+  "variadic": [
+    "zoePrintf"
+  ],
+  "sizes": {
+    "glScene::Component": 8,
+    "glScene::Node": 144,
+    "glScene::Text": 208,
+    "glScene::Texture": 16,
+    "glScene::Sprite": 192,
+    "glScene::NodeGroup": 160
+  },
+  "replace": {
+    "include/types.h": [
+      [
+        "    int m_Last_Multiplier[3];",
+        "    mutable int m_Last_Multiplier[3];",
+        "RenderScore updates this cache in a const method. The records do not distinguish mutable from a cast."
+      ],
+      [
+        "    static const int GROUP_NUM_BUTTONS;",
+        "    static const int GROUP_NUM_BUTTONS = 3;",
+        "GetMaximumButton returns 3, and the arrays behind it have three places."
+      ],
+      [
+        "    glScene::NodeGroup *m_PartSelectButtons[3];",
+        "    glScene::NodeGroup *m_PartSelectButtons[GROUP_NUM_BUTTONS];",
+        "Use the recorded button count for the three slots."
+      ],
+      [
+        "    glScene::NodeGroup *m_PartSelectButtonsText[3];",
+        "    glScene::NodeGroup *m_PartSelectButtonsText[GROUP_NUM_BUTTONS];",
+        "Use the recorded button count for the three slots."
+      ],
+      [
+        "    glScene::NodeGroup *m_DifficultySelectButtons[3];",
+        "    glScene::NodeGroup *m_DifficultySelectButtons[GROUP_NUM_BUTTONS];",
+        "Use the recorded button count for the three slots."
+      ],
+      [
+        "    static const int NUM_ARROW_DIRECTIONS;",
+        "    static const int NUM_ARROW_DIRECTIONS = 4;",
+        "ScreenPositionScreen loops over four arrows."
+      ],
+      [
+        "    glScene::NodeGroup *m_moveArrowSelection[4];",
+        "    glScene::NodeGroup *m_moveArrowSelection[NUM_ARROW_DIRECTIONS];",
+        "Use the recorded direction count for the four slots."
+      ],
+      [
+        "class NewMicPS2Logitech : public NewMicPS2\n{\npublic:\n    NewMicPS2Logitech(unsigned int id);\n    virtual ~NewMicPS2Logitech();\n    virtual void Update(float time);\n    virtual unsigned int NumValues() const;\n    virtual const float *GetValues() const;\n    virtual void ForceFeed(const float *values, unsigned int num);\n    virtual void SetPlayback(bool playback);\n    virtual bool GetPlayback() const;\n    virtual unsigned int GetSampleRate() const;\n    virtual bool IsConnected() const;\n    virtual void SetVolume(float volume);\n    virtual float GetVolume() const;\n",
+        "class NewMicPS2Logitech : public NewMicPS2\n{\npublic:\n    NewMicPS2Logitech(unsigned int id);\n    virtual ~NewMicPS2Logitech();\n    virtual void Update(float time);\n    virtual unsigned int NumValues() const;\n    virtual const float *GetValues() const;\n    virtual void ForceFeed(const float *values, unsigned int num);\n    virtual void SetPlayback(bool playback);\n    virtual bool GetPlayback() const;\n    virtual unsigned int GetSampleRate() const;\n    virtual bool IsConnected() const;\n    virtual void SetVolume(float volume);\n    virtual float GetVolume() const;\n    virtual void TryConnect() {}\n",
+        "in the vtable at +44 (_ZN5Audio17NewMicPS2Logitech10TryConnectEv), a function of 9 instructions with an empty body"
+      ],
+      [
+        "    static const unsigned int MAX_MICS;",
+        "    static const unsigned int MAX_MICS = 2;",
+        "The factory has two microphone slots. Its loops use 2 and the executable has no separate definition of MAX_MICS."
+      ],
+      [
+        "    static const unsigned int NUM;",
+        "    static const unsigned int NUM = 2;",
+        "The factory has two microphone slots. Its loops use 2 and the executable has no separate definition of NUM."
+      ],
+      [
+        "    static const unsigned int NUM_PLAYERS;",
+        "    static const unsigned int NUM_PLAYERS = 2;",
+        "the name is recorded; the value is from the array sizes and loops that use it"
+      ],
+      [
+        "    static const int MAX_BUTTONS;",
+        "    static const int MAX_BUTTONS = 5;",
+        "the name is recorded; the value is from the array sizes and loops that use it"
+      ],
+      [
+        "    static const int NUM_VISIBLE_CARDS;",
+        "    static const int NUM_VISIBLE_CARDS = 6;",
+        "the name is recorded; the value is from the array sizes and loops that use it"
+      ],
+      [
+        "    static const int kMaxOptions;",
+        "    static const int kMaxOptions = 3;",
+        "the name is recorded; the value is from the array sizes and loops that use it"
+      ],
+      [
+        "    void (*m_Callback)();                                   // 0x58",
+        "    void (*m_Callback)(void *, int);                        // 0x58",
+        "called with m_CallbackParam and a number"
+      ],
+      [
+        "    static void (*ms_zoeMCCallback)();",
+        "    static void (*ms_zoeMCCallback)(int);",
+        "takes MsgCallbackParams::resultCallback, which gets _ZN5zoeMC17MsgResultCallbackEi"
+      ],
+      [
+        "    void (*resultCallback)();                               // 0x18",
+        "    void (*resultCallback)(int);                            // 0x18",
+        "_ZN5zoeMC17MsgResultCallbackEi"
+      ],
+      [
+        "    void (*m_selectionCB)();                                // 0xB0",
+        "    void (*m_selectionCB)(void *, int);                     // 0xB0",
+        "the parameter of SetSelectionCB"
+      ],
+      [
+        "    static void (*m_LastCallback)();",
+        "    static void (*m_LastCallback)(void *, zoeMC::eMCError, int);",
+        "the parameter of MemCard::Save"
+      ],
+      [
+        "    kMCError_DeviceNotAvailable\n};\n}\n\n",
+        "    kMCError_DeviceNotAvailable\n};\nenum eMCOp { kMCOp_Save, kMCOp_Exists, kMCOp_DirExists, kMCOp_Load, kMCOp_Delete, kMCOp_CheckSpace, kMCOp_GetSize, kMCOp_GetSignIn, kMCOp_GetDevice };\nenum eMCText { kMCText_Title, kMCText_Subtitle, kMCText_Detail };\nenum eMCFile { kMCFile_Data, kMCFile_Icon, kMCFile_Banner, kMCFile_Metadata };\n}\n\n",
+        "the zoeMC enumerations and their names are in the stabs, as MemCard's parameters; the callers use it as a bool"
+      ],
+      [
+        "    enum eMCOp {\n        kMCOp_Save,\n        kMCOp_Exists,\n        kMCOp_DirExists,\n        kMCOp_Load,\n        kMCOp_Delete,\n        kMCOp_CheckSpace,\n        kMCOp_GetSize,\n        kMCOp_GetSignIn,\n        kMCOp_GetDevice\n    };\n",
+        "",
+        "the zoeMC enumerations and their names are in the stabs, as MemCard's parameters; the callers use it as a bool"
+      ],
+      [
+        "    static MemCard::eMCOp m_LastOp;\n",
+        "    static zoeMC::eMCOp m_LastOp;\n",
+        "the zoeMC enumerations and their names are in the stabs, as MemCard's parameters"
+      ],
+      [
+        "class Resource\n",
+        "class Component\n{\npublic:\n    virtual ~Component();\n    virtual void Update(float);\n    virtual void Render();\n\npublic:\n    std::string m_name;                             // 0x4\n};\n}\n\nnamespace glScene\n{\nclass Resource : public Component\n",
+        "a Resource is a Component; AddLoadRequests and Unload are in the virtual table at 0x4F5520"
+      ],
+      [
+        "        void (*m_func)();                                       // 0x4\n",
+        "        void (*m_func)(const void *, unsigned int, void *);     // 0x4\n",
+        "lost in the records; found in the code"
+      ],
+      [
+        "    virtual ~Resource();\n};\n",
+        "    virtual ~Resource();\n    virtual void AddLoadRequests(std::list<LoadRequest> &) const = 0;\n    virtual void Unload();\n};\n}\n\nnamespace glScene\n{\nclass Font : public Resource\n{\npublic:\n    virtual ~Font();\n    virtual void AddLoadRequests(std::list<Resource::LoadRequest> &) const;\n    virtual void Unload();\n\npublic:\n    zoeFont::Typeface *m_typeface;                          // 0x8, our name\n    std::string m_filename;                                 // 0xC, our name\n    float m_textureScale;                                   // 0x10, our name\n    char m_unknown14[12];\n};\n",
+        "0x20 bytes (CreateFont); Unload deletes the typeface"
+      ],
+      [
+        "    static const unsigned int ALWAYS_WHITE;\n",
+        "    static const unsigned int ALWAYS_WHITE = 1;\n",
+        "the name is recorded; LinePrinter::PrintChar (0x2DF854) tests bit 1"
+      ],
+      [
+        "    static const unsigned int OFF;",
+        "    static const unsigned int OFF = 1;",
+        "SwitchOff sets bit zero and Off tests it."
+      ],
+      [
+        "    static const unsigned int MAX_SONGS;",
+        "    static const unsigned int MAX_SONGS = 5;",
+        "SetList holds five songs and AddSong checks against 5."
+      ],
+      [
+        "    static const int MAX_NUM_SCREENS;",
+        "    static const int MAX_NUM_SCREENS = 200;",
+        "The screen array and ClearScreens loop both have 200 entries."
+      ],
+      [
+        "    static const int kMaxDownSample;",
+        "    static const int kMaxDownSample = 3;",
+        "The three HPS loops test against 3, the length of both pointer arrays."
+      ],
+      [
+        "    static const unsigned int kMidiNoteMax;",
+        "    static const unsigned int kMidiNoteMax = 127;",
+        "Init tests below 128."
+      ],
+      [
+        "    static const unsigned int kMidiNoteStart;",
+        "    static const unsigned int kMidiNoteStart = 21;",
+        "Init starts at 21."
+      ],
+      [
+        "    static const unsigned int kMiddleAMidiNote;",
+        "    static const unsigned int kMiddleAMidiNote = 69;",
+        "Init measures the distance from 69."
+      ],
+      [
+        "    static const unsigned int kMidiNoteNum;",
+        "    static const unsigned int kMidiNoteNum = 106;",
+        "DeInit stops at index 106, the length of m_pMidiNoteInfo."
+      ],
+      [
+        "    static const int kNoteNumber;",
+        "    static const int kNoteNumber = 12;",
+        "Init takes the note index modulo 12."
+      ],
+      [
+        "    ~FileSystemHandler();",
+        "    ~FileSystemHandler();\n    ZoeSound::FileSystemResource *GetFileSystemResource() const { return m_pFileSystemHandler; }",
+        "The accessor at 0x41E1CC returns the first member. InitSound stores it as a FileSystemResource pointer."
+      ],
+      [
+        "    static const unsigned int m_charPoolSize;",
+        "    static const unsigned int m_charPoolSize = 95;",
+        "Both name entry classes have 95 entries. SetName checks against 95 and the reverse wrap uses 94."
+      ],
+      [
+        "    static const int MAX_VIDS;",
+        "    static const int MAX_VIDS = 10;",
+        "VideoSystem has two arrays of ten entries. Update and Destroy use the same bound."
+      ]
+    ],
+    "include/engine.h": [
+      [
+        "    int IterateChildren(const TiXmlNode *previous);",
+        "    TiXmlNode *IterateChildren(const TiXmlNode *previous);",
+        "The non-const overload used by SongLoader::Load returns TiXmlNode * in the debug record."
+      ],
+      [
+        "virtual TiXmlElement *ToElement() const;",
+        "virtual const TiXmlElement *ToElement() const;",
+        "TinyXML's public header"
+      ],
+      [
+        "class Component\n{\npublic:\n    virtual ~Component();\n    virtual void Update(float);\n    virtual void Render();\n\npublic:\n    std::string m_name;                             // 0x4\n};\n}\n\nnamespace glScene\n{\n",
+        "",
+        "a Resource is a Component; AddLoadRequests and Unload are in the virtual table at 0x4F5520"
+      ],
+      [
+        "    char m_unknown94[12];\n    float m_size;",
+        "    std::vector<std::string> m_words;               // our name\n    float m_size;",
+        "Text initializes three vector pointers at 0x94 before the float at 0xA0."
+      ],
+      [
+        "    virtual int AddLoadRequests(std::list<Resource::LoadRequest> &) const;\n    virtual int Unload();\n",
+        "    virtual void AddLoadRequests(std::list<Resource::LoadRequest> &) const;\n    virtual void Unload();\n",
+        "lost in the records; found in the code"
+      ],
+      [
+        "    virtual int Exists(const std::string &) = 0;\n",
+        "    virtual bool Exists(const std::string &) = 0;\n",
+        "the callers use it as a bool"
+      ],
+      [
+        "public:\n    virtual ~ShellFileInputSource();\n    virtual int Exists(const std::string &);\n    virtual int Open(const std::string &);\n",
+        "public:\n    ShellFileInputSource();\n    virtual ~ShellFileInputSource();\n    virtual bool Exists(const std::string &);\n    virtual int Open(const std::string &);\n",
+        "sizes from operator new; the parameters from the mangled names; the callers use it as a bool"
+      ],
+      [
+        "    int IsOpen() const;\n};\n",
+        "    int IsOpen() const;\n\nprivate:\n    char m_unknown4[0x98];\n};\n",
+        "lost in the records; found in the code"
+      ],
+      [
+        "public:\n    virtual ~AlignedBufferInputSource();\n    virtual int Exists(const std::string &);\n    virtual int Open(const std::string &);\n",
+        "public:\n    AlignedBufferInputSource(unsigned int bufferSize, unsigned int alignment, InputSource &source); // our names of the parameters\n    virtual ~AlignedBufferInputSource();\n    virtual bool Exists(const std::string &);\n    virtual int Open(const std::string &);\n",
+        "sizes from operator new; the parameters from the mangled names; the callers use it as a bool"
+      ],
+      [
+        "    int RefreshBuffer();\n};\n",
+        "    int RefreshBuffer();\n\nprivate:\n    char m_unknown4[0x1C];\n};\n",
+        "lost in the records; found in the code"
+      ],
+      [
+        "public:\n    virtual ~ArchiveInputSource();\n    virtual int Exists(const std::string &);\n    virtual int Open(const std::string &);\n",
+        "public:\n    ArchiveInputSource(InputSource &source);        // our names of the parameters\n    virtual ~ArchiveInputSource();\n    virtual bool Exists(const std::string &);\n    virtual int Open(const std::string &);\n",
+        "sizes from operator new; the parameters from the mangled names; the callers use it as a bool"
+      ],
+      [
+        "    int GetString();\n};\n",
+        "    int GetString();\n\nprivate:\n    char m_unknown4[0x10024];\n};\n",
+        "lost in the records; found in the code"
+      ],
+      [
+        "public:\n    virtual ~TiXmlDocument();\n",
+        "public:\n    TiXmlDocument();\n    virtual ~TiXmlDocument();\n",
+        "Clone allocates 72 bytes"
+      ],
+      [
+        "    TiXmlElement *RootElement();\n};\n",
+        "    TiXmlElement *RootElement();\n\nprivate:\n    char m_unknown4[68];\n};\n",
+        "lost in the records; found in the code"
+      ],
+      [
+        "public:\n    virtual ~AnimationSet();\n",
+        "public:\n    AnimationSet();\n    virtual ~AnimationSet();\n",
+        "size from operator new"
+      ],
+      [
+        "    int GetTextureRqList() const;\n",
+        "    std::vector<std::pair<std::string, unsigned int *> > GetTextureRqList() const;\n\nprivate:\n    char m_unknown4[0x24];\n",
+        "the type that the callers use"
+      ],
+      [
+        "    virtual ~Text();",
+        "    Text();\n    virtual ~Text();",
+        "CreateText and ScreenAdjuster allocate 208 bytes and call Text::Text. Render follows the font pointer at 0xC4."
+      ],
+      [
+        "class AnimationWrapper\n{\npublic:\n};",
+        "class AnimationWrapper\n{\npublic:\n    virtual ~AnimationWrapper();\n    virtual void Update() = 0;                             // our name\n    virtual void ShiftAnimation(const std::string &) = 0;  // our name\n    virtual bool HasFinished() const = 0;                  // our name\n    virtual bool IsPaused() const = 0;                     // our name\n    virtual void SetPaused(bool) = 0;                      // our name\n};",
+        "Actor deletes through slot 1 and calls slots 2 through 6. Names, qualifiers, purity and unused return types are inferred."
+      ]
+    ]
+  },
+  "enums": {
+    "zoeMC::MsgCallbackParams::eMCMsg": "zoeMC::eMCMsg"
+  }
+}

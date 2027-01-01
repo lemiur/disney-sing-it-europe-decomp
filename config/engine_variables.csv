@@ -1,0 +1,36 @@
+address,size,file,scope,name,declaration
+0x006C66C0,1216,engine/MemCard_ps2.cpp,file,_ZN5zoeMC10g_FileListE,sceMcTblGetDir g_FileList[19]
+0x00634250,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC12g_nCardFilesE,int g_nCardFiles
+0x00634254,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC5g_CRCE,unsigned int g_CRC
+0x006C6B80,20,engine/MemCard_ps2.cpp,file,_ZN5zoeMC11g_StateDataE,StateData g_StateData
+0x004E5068,1024,engine/CRC32.cpp,file,_ZN5zoeMC10g_CRCTableE,const unsigned int g_CRCTable[256]
+0x00632358,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC19MAX_ROOTNAME_LENGTHE,int MAX_ROOTNAME_LENGTH
+0x0063235C,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC20MAX_GAMETITLE_LENGTHE,int MAX_GAMETITLE_LENGTH
+0x00632360,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC22MAX_DISPLAYNAME_LENGTHE,int MAX_DISPLAYNAME_LENGTH
+0x00632364,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC25MAX_DISPLAYDETAILS_LENGTHE,int MAX_DISPLAYDETAILS_LENGTH
+0x00632368,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC18MAX_KEYWORD_LENGTHE,int MAX_KEYWORD_LENGTH
+0x0063236C,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC19MAX_FILENAME_LENGTHE,int MAX_FILENAME_LENGTH
+0x00632370,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC12MAX_NAME_LENE,int MAX_NAME_LEN
+0x00632374,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC9MAX_FILESE,int MAX_FILES
+0x00632378,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC14MIN_STATE_TIMEE,float MIN_STATE_TIME
+0x0063237C,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC12FILE_OPENINGE,int FILE_OPENING
+0x00632380,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC12FILE_WRITINGE,int FILE_WRITING
+0x00632384,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC15FILE_WRITINGCRCE,int FILE_WRITINGCRC
+0x00632388,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC12FILE_READINGE,int FILE_READING
+0x0063238C,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC15FILE_READINGCRCE,int FILE_READINGCRC
+0x00632390,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC12FILE_CLOSINGE,int FILE_CLOSING
+0x00632394,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC13DELAYED_STATEE,int DELAYED_STATE
+0x00632398,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC13DELAYED_ERRORE,int DELAYED_ERROR
+0x0063239C,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC16PS2_MAX_NAME_LENE,int PS2_MAX_NAME_LEN
+0x006323A0,4,engine/MemCard_ps2.cpp,file,_ZN5zoeMC17PS2_MAX_DIR_FILESE,int PS2_MAX_DIR_FILES
+0x006323B0,4,engine/MCCommon.cpp,file,_ZN5zoeMC19MAX_ROOTNAME_LENGTHE,int MAX_ROOTNAME_LENGTH
+0x006323B4,4,engine/MCCommon.cpp,file,_ZN5zoeMC20MAX_GAMETITLE_LENGTHE,int MAX_GAMETITLE_LENGTH
+0x006323B8,4,engine/MCCommon.cpp,file,_ZN5zoeMC22MAX_DISPLAYNAME_LENGTHE,int MAX_DISPLAYNAME_LENGTH
+0x006323BC,4,engine/MCCommon.cpp,file,_ZN5zoeMC25MAX_DISPLAYDETAILS_LENGTHE,int MAX_DISPLAYDETAILS_LENGTH
+0x006323C0,4,engine/MCCommon.cpp,file,_ZN5zoeMC18MAX_KEYWORD_LENGTHE,int MAX_KEYWORD_LENGTH
+0x006323C4,4,engine/MCCommon.cpp,file,_ZN5zoeMC19MAX_FILENAME_LENGTHE,int MAX_FILENAME_LENGTH
+0x006323C8,4,engine/MCCommon.cpp,file,_ZN5zoeMC12MAX_NAME_LENE,int MAX_NAME_LEN
+0x006323CC,4,engine/MCCommon.cpp,file,_ZN5zoeMC9MAX_FILESE,int MAX_FILES
+0x004E4F18,332,engine/MCCommon.cpp,global,_ZN5zoeMC11g_OperationE,OperationDesc g_Operation
+0x006323A8,4,engine/MCCommon.cpp,global,_ZN5zoeMC13g_MsgCallbackE,MsgCallback g_MsgCallback
+0x006323AC,4,engine/MCCommon.cpp,global,_ZN5zoeMC13g_pMsgCBParamE,void * g_pMsgCBParam

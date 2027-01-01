@@ -1,0 +1,37 @@
+file,function,rule,evidence
+frontend/components/Carousel.cpp,Frontend::Carousel::MoveCardsUp,R10,"`- 180.0f + 0.0f`: the original has `sub.s; mtc1 $zero; add.s` in one statement (line 463). Without `+ 0.0f` there are 110 instructions instead of 112. Of seven other spellings only the two that also add 0.0f match."
+frontend/components/Carousel.cpp,Frontend::Carousel::MoveCardsAutomatic,empty-branch,"Two empty branches (MOVE_DOWN, MOVE_UP): the original has them (lines 486 and 490, each a `b` to the end). Two ways of joining the conditions gave 183 and 179 instructions instead of 187."
+frontend/components/glSceneButtonMenuItem.cpp,Frontend::glSceneButtonMenuItem::SetFocus,R12,"`f == true`: the original loads the byte, adds `addiu 1` and branches with `bne`. `if (f)` and `if (f != false)` are one instruction short; `f == 1` matches but reads worse."
+frontend/components/glSceneButtonMenuItem.cpp,Frontend::glSceneButtonMenuItem::SetEnabled,R12,"`enable == true`: the original loads the byte, adds `addiu 1` and branches with `bne`. `if (enable)` and `if (enable != false)` are one instruction short."
+game/logic/SingItLogic.cpp,SingItLogic::CheckPlayerMultiplier,R12,"`emptyPage == true` matches. Both `if (emptyPage)` and `emptyPage != false` change the instructions. `== 1` and `true == emptyPage` match but read worse."
+frontend/screens/game/GigModeScoreBreakdown.cpp,Frontend::GigModeScoreBreakdown::OnEnter,R12,"twoScoreBoards == true gives 2265 instructions, plain gives 2264."
+frontend/screens/game/SingitGameScreen.cpp,Frontend::SingItGameScreen::DrawGame,R12,"OnYourOwn() != true gives 569 instructions, plain gives 568."
+frontend/screens/game/SingitGameScreen.cpp,Frontend::SingItGameScreen::DrawGame,R12,"m_cheatMode == true gives 569 instructions, plain gives 568."
+frontend/screens/game/SingitGameScreen.cpp,Frontend::SingItGameScreen::FinishGame,R12,"OnYourOwn() == true gives 470 instructions, plain gives 469."
+frontend/screens/game/SingitGameScreen.cpp,Frontend::SingItGameScreen::DrawGame,R4,"The disabled block accounts for a 16-byte slot and line 667. A const bool gives 570 instructions instead of 569. Its contents are unknown."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::IsInNameEntryMode,R12,"m_ScoresSubmitted[0] compared to true. All four comparisons give 425 instructions, plain gives 421."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::IsInNameEntryMode,R12,"IsDone() for player one compared to true. All four comparisons give 425 instructions, plain gives 421."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::IsInNameEntryMode,R12,"m_ScoresSubmitted[1] compared to true. All four comparisons give 425 instructions, plain gives 421."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::IsInNameEntryMode,R12,"IsDone() for player two compared to true. All four comparisons give 425 instructions, plain gives 421."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::CheckForNewScoreEntries,R12,"first m_ScoresSubmitted[0] compared to true. All four comparisons give 401 instructions, plain gives 397."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::CheckForNewScoreEntries,R12,"first m_ScoresSubmitted[1] compared to true. All four comparisons give 401 instructions, plain gives 397."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::CheckForNewScoreEntries,R12,"second m_ScoresSubmitted[0] compared to true. All four comparisons give 401 instructions, plain gives 397."
+frontend/screens/menus/personal/HighScores.cpp,Frontend::HighScores::CheckForNewScoreEntries,R12,"second m_ScoresSubmitted[1] compared to true. All four comparisons give 401 instructions, plain gives 397."
+game/rendering/Backplate.cpp,SongRenderer::Backplate::Render,R12,"OnYourOwn() == true gives 230 instructions, plain and != false give 229."
+game/rendering/Bar.cpp,SongRenderer::BarRenderer::Render,R12,"OnYourOwn() == true gives 681 instructions, plain and != false give 680."
+game/rendering/Line.cpp,SongRenderer::LineRenderer::Render,R12,"OnYourOwn() == true gives 209 instructions, plain and != false give 208."
+game/rendering/caret.cpp,Caret::RenderCaret,R12,"OnYourOwn() == true gives 213 instructions, plain and != false give 212."
+game/rendering/caret.cpp,Caret::RenderBall,R12,"OnYourOwn() == true gives 152 instructions, plain and != false give 151."
+game/rendering/caret.cpp,Caret::RenderParticles,R12,"OnYourOwn() == true gives 50 instructions, plain and != false give 49."
+frontend/screens/profile/TextEntry.cpp,Frontend::TextEntry::SetName,R12,"A bool compared explicitly gives 129 instructions, plain gives 128."
+frontend/screens/profile/ScoreNameEntry.cpp,Frontend::ScoreNameEntry::SetName,R12,"A bool compared explicitly gives 129 instructions, plain gives 128."
+frontend/screens/profile/ScoreNameMessageBox.cpp,Frontend::ScoreNameMessageBox::UpdateInput,R12,"A bool compared explicitly gives 300 instructions, plain gives 299."
+frontend/screens/profile/TextEntry.cpp,Frontend::TextEntry::SetName,cast,j < (int) m_charPoolSize: one instruction differs without the cast. The assertion text `playerId < (int)MAX_PLAYERS` shows the same habit.
+frontend/screens/profile/ScoreNameEntry.cpp,Frontend::ScoreNameEntry::SetName,cast,j < (int) m_charPoolSize: one instruction differs without the cast. The assertion text `playerId < (int)MAX_PLAYERS` shows the same habit.
+frontend/screens/profile/TextEntry.cpp,Frontend::TextEntry::CalculateOffset,const_cast,const_cast at DefaultTypeface(): 148 instructions; a const local gives 147.
+frontend/screens/profile/ScoreNameEntry.cpp,Frontend::ScoreNameEntry::CalculateOffset,const_cast,const_cast at DefaultTypeface(): 154 instructions; a const local gives 153.
+frontend/screens/academy/VideoScreen.cpp,Frontend::VideoScreen::RenderTitles,R4,Switched-off block with a local font: it gives 16 bytes of stack and line record 394. Without it there are 18 differences; a const bool gives 139 instructions instead of 138. Its contents are a guess.
+video/BinkPS2Textures/binktextures.h,get_next_bit_level,R3,"One line of assembly (plzcw), same variable in and out: 87 of 87 instructions and line record 117. The plain loop leaves 11 places; a second variable gives 89 instructions."
+ui/Cursor.cpp,Cursor::Update,form,"The recorded local active, set and tested, and 0.0f + m_screenZeroOffset: 294 instructions. Without both 285, with one of them 289 or 290."
+frontend/screens/menus/gamemode/TeamRound.cpp,Frontend::TeamRoundScreen::SetInfoText,empty-branch,"116 instructions; with the condition inverted 114. The original has a jump of its own for it, and its line numbers leave room only for the braces."
+frontend/screens/menus/gamemode/SongSelect.cpp,Frontend::SongSelectScreen::SetInfoText,empty-branch,"262 instructions; inverted 260, without the branch 252. The original has a jump of its own for it, and its line numbers leave room only for the braces."

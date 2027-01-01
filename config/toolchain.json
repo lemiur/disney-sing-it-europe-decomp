@@ -1,0 +1,14 @@
+{
+  "compilers": "~/wots/compilers",
+  "folder": "ee-gcc3.2-030926",
+  "cc": "lib/gcc-lib/ee/3.2-ee-030926/cc1plus",
+  "cc_c": "lib/gcc-lib/ee/3.2-ee-030926/cc1",
+  "cpp": "lib/gcc-lib/ee/3.2-ee-030926/cpp0",
+  "as": "ee/bin/as",
+  "cflags": "-O0 -g -fno-access-control",
+  "asflags": "-g -mdebug",
+  "folders": [
+    {"units": "engine/Zoe*", "cflags": "-O0 -G8 -fno-access-control", "asflags": "-mdebug"},
+    {"units": "engine/fmod/*", "cflags": "-O0 -G8 -fno-access-control", "asflags": "-mdebug"}
+  ]
+}

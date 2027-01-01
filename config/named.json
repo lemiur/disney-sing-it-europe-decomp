@@ -1,0 +1,1405 @@
+[
+  {
+    "files": [
+      "named/shared/newlib/0/libc/locale/locale.c",
+      "named/shared/newlib/0/libc/stdio/sscanf.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/cc1.exe",
+    "as": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/ps2eeas.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -DMB_CAPABLE",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp/inc",
+      "named/shared/newlib/0/gcc",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/1/libc/reent/signalr.c",
+      "named/shared/newlib/1/libc/stdio/findfp.c",
+      "named/shared/newlib/1/libc/stdio/stdio.c",
+      "named/shared/newlib/1/libc/stdlib/atof.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.96/lib/gcc-lib/ee/2.96-ee-001003-1/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=96 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES",
+    "include": [
+      "named/shared/newlib/1/include",
+      "named/shared/newlib/1/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/1/libc/stdlib/abort.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=96 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DMISSING_SYSCALL_NAMES",
+    "include": [
+      "named/shared/newlib/1/include",
+      "named/shared/newlib/1/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/1/libm/math/w_pow.c",
+      "named/shared/newlib/1/libm/math/w_sqrt.c",
+      "named/shared/newlib/1/libm/math/wf_acos.c",
+      "named/shared/newlib/1/libm/math/wf_pow.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.96/lib/gcc-lib/ee/2.96-ee-001003-1/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=96 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -D_IEEE_LIBM",
+    "include": [
+      "named/shared/newlib/1/include",
+      "named/shared/newlib/1/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/00/libc/crt0.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/00/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/00/libkernl/filestub.c",
+      "named/shared/sony/00/libkernl/sifrpc.c",
+      "named/shared/sony/00/libmc/libmc.c",
+      "named/shared/sony/00/libpad/libpad.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/00/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/01/libkernl/klib.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/01/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/02/libc/memcmp.c",
+      "named/shared/sony/02/libcdvd/eecdvd.c",
+      "named/shared/sony/02/libcdvd/stream/eecdvd.c",
+      "named/shared/sony/02/libgraph/sync/graphdev.c",
+      "named/shared/sony/02/libkernl/initsys.c",
+      "named/shared/sony/02/libkernl/intr.c",
+      "named/shared/sony/02/libkernl/klib.c",
+      "named/shared/sony/02/libkernl/sifcmd.c",
+      "named/shared/sony/02/libkernl/thread.c",
+      "named/shared/sony/02/libvu0/libvu0.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/02/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/03/libkernl/eeloadfile.c",
+      "named/shared/sony/03/libkernl/iopheap.c",
+      "named/shared/sony/03/libkernl/iopreset.c",
+      "named/shared/sony/03/libkernl/sifcmd.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/03/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/04/libcdvd/eecdvd.c",
+      "named/shared/sony/04/libgraph/reset/graphdev.c",
+      "named/shared/sony/04/libkernl/diei.c",
+      "named/shared/sony/04/libkernl/exit.c",
+      "named/shared/sony/04/libkernl/kprintf.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/04/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/05/libkernl/alarm.c",
+      "named/shared/sony/05/libkernl/cache.c",
+      "named/shared/sony/05/libkernl/deci2.c",
+      "named/shared/sony/05/libkernl/glue.c",
+      "named/shared/sony/05/libkernl/libosd.c",
+      "named/shared/sony/05/libkernl/timer.c",
+      "named/shared/sony/05/libkernl/timeralarm.c",
+      "named/shared/sony/05/libkernl/tlbfunc.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/05/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/06/libkernl/iopnotify.c",
+      "named/shared/sony/06/libkernl/tlbtrap.c",
+      "named/shared/sony/06/libkernl/tty.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/06/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/07/libcdvd/eecdvd.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0 -fno-strict-aliasing",
+    "include": [
+      "named/shared/sony/07/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/08/libc/strcat.c",
+      "named/shared/sony/08/libc/strcmp.c",
+      "named/shared/sony/08/libc/strlen.c",
+      "named/shared/sony/08/libc/strncmp.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/08/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/09/libc/memchr.c",
+      "named/shared/sony/09/libc/strchr.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/09/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/10/libc/strncat.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G8",
+    "include": [
+      "named/shared/sony/10/include"
+    ]
+  },
+  {
+    "files": [
+      "named/lua/lapi.c",
+      "named/lua/lauxlib.c",
+      "named/lua/lbaselib.c",
+      "named/lua/lcode.c",
+      "named/lua/ldblib.c",
+      "named/lua/ldebug.c",
+      "named/lua/ldo.c",
+      "named/lua/ldump.c",
+      "named/lua/lfunc.c",
+      "named/lua/lgc.c",
+      "named/lua/linit.c",
+      "named/lua/liolib.c",
+      "named/lua/llex.c",
+      "named/lua/lmathlib.c",
+      "named/lua/lmem.c",
+      "named/lua/loadlib.c",
+      "named/lua/lobject.c",
+      "named/lua/lopcodes.c",
+      "named/lua/loslib.c",
+      "named/lua/lparser.c",
+      "named/lua/lstate.c",
+      "named/lua/lstring.c",
+      "named/lua/lstrlib.c",
+      "named/lua/ltable.c",
+      "named/lua/ltablib.c",
+      "named/lua/ltm.c",
+      "named/lua/lundump.c",
+      "named/lua/lvm.c",
+      "named/lua/lzio.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O1 -G8 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/lua"
+    ]
+  },
+  {
+    "files": [
+      "named/tinyxml/tinystr.cpp",
+      "named/tinyxml/tinyxml.cpp",
+      "named/tinyxml/tinyxmlerror.cpp",
+      "named/tinyxml/tinyxmlparser.cpp"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O1 -G8 -DTIXML_USE_STL -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int -D_GLIBCPP_RESOLVE_LIB_DEFECTS -D_GLIBCPP_USE_LONG_LONG",
+    "include": [
+      "named/libstdcpp/include",
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/tinyxml"
+    ]
+  },
+  {
+    "files": [
+      "named/ogg/bitwise.c",
+      "named/ogg/framing.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O3 -G0 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/ogg"
+    ]
+  },
+  {
+    "files": [
+      "named/vorbis/analysis.c",
+      "named/vorbis/bitrate.c",
+      "named/vorbis/block.c",
+      "named/vorbis/codebook.c",
+      "named/vorbis/envelope.c",
+      "named/vorbis/floor0.c",
+      "named/vorbis/floor1.c",
+      "named/vorbis/info.c",
+      "named/vorbis/lookup.c",
+      "named/vorbis/lpc.c",
+      "named/vorbis/lsp.c",
+      "named/vorbis/mapping0.c",
+      "named/vorbis/mdct.c",
+      "named/vorbis/psy.c",
+      "named/vorbis/registry.c",
+      "named/vorbis/res0.c",
+      "named/vorbis/sharedbook.c",
+      "named/vorbis/smallft.c",
+      "named/vorbis/synthesis.c",
+      "named/vorbis/vorbisenc.c",
+      "named/vorbis/vorbisfile.c",
+      "named/vorbis/window.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O3 -G0 -fshort-double -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/ogg",
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/vorbis"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/muldi3.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_muldi3 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/floatdidf.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_floatdidf -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/floatdisf.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_floatdisf -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/fixunsdfdi.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_fixunsdfdi -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/fixdfdi.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_fixdfdi -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/fixunssfdi.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_fixunssfdi -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/fixsfdi.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_fixsfdi -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/divdi3.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_divdi3 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/udivdi3.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_udivdi3 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/umoddi3.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_umoddi3 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/moddi3.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DL_moddi3 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/pack_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_pack_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/unpack_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_unpack_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/addsub_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_addsub_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/mul_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_mul_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/div_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_div_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/fpcmp_parts_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_fpcmp_parts_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/compare_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_compare_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/si_to_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_si_to_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/df_to_si.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_df_to_si -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/make_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_make_df -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/df_to_sf.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_df_to_sf -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/df_to_usi.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_df_to_usi -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/pack_sf.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_pack_sf -DFLOAT -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/unpack_sf.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_unpack_sf -DFLOAT -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/make_sf.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_make_sf -DFLOAT -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/sf_to_df.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_sf_to_df -DFLOAT -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/sf_to_usi.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -DUS_SOFTWARE_GOFAST -DFINE_GRAINED_LIBRARIES -DL_sf_to_usi -DFLOAT -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/gcc32/unwind-dw2-fde.c",
+      "named/gcc32/unwind-dw2.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GCC -fexceptions -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/gcc32"
+    ]
+  },
+  {
+    "files": [
+      "named/libstdcpp/config/io/basic_file_stdio.cc",
+      "named/libstdcpp/config/locale/generic/c_locale.cc",
+      "named/libstdcpp/config/locale/generic/collate_members.cc",
+      "named/libstdcpp/config/locale/generic/ctype_members.cc",
+      "named/libstdcpp/config/locale/generic/messages_members.cc",
+      "named/libstdcpp/config/locale/generic/monetary_members.cc",
+      "named/libstdcpp/config/locale/generic/numeric_members.cc",
+      "named/libstdcpp/config/locale/generic/time_members.cc",
+      "named/libstdcpp/libsupc++/del_op.cc",
+      "named/libstdcpp/libsupc++/del_opnt.cc",
+      "named/libstdcpp/libsupc++/del_opv.cc",
+      "named/libstdcpp/libsupc++/del_opvnt.cc",
+      "named/libstdcpp/libsupc++/eh_alloc.cc",
+      "named/libstdcpp/libsupc++/eh_aux_runtime.cc",
+      "named/libstdcpp/libsupc++/eh_catch.cc",
+      "named/libstdcpp/libsupc++/eh_exception.cc",
+      "named/libstdcpp/libsupc++/eh_globals.cc",
+      "named/libstdcpp/libsupc++/eh_personality.cc",
+      "named/libstdcpp/libsupc++/eh_terminate.cc",
+      "named/libstdcpp/libsupc++/eh_throw.cc",
+      "named/libstdcpp/libsupc++/eh_type.cc",
+      "named/libstdcpp/libsupc++/new_handler.cc",
+      "named/libstdcpp/libsupc++/new_op.cc",
+      "named/libstdcpp/libsupc++/new_opnt.cc",
+      "named/libstdcpp/libsupc++/new_opv.cc",
+      "named/libstdcpp/libsupc++/new_opvnt.cc",
+      "named/libstdcpp/libsupc++/pure.cc",
+      "named/libstdcpp/libsupc++/tinfo.cc",
+      "named/libstdcpp/libsupc++/tinfo2.cc",
+      "named/libstdcpp/libsupc++/vec.cc",
+      "named/libstdcpp/src/bitset.cc",
+      "named/libstdcpp/src/codecvt.cc",
+      "named/libstdcpp/src/complex_io.cc",
+      "named/libstdcpp/src/concept-inst.cc",
+      "named/libstdcpp/src/fstream-inst.cc",
+      "named/libstdcpp/src/fstream.cc",
+      "named/libstdcpp/src/functexcept.cc",
+      "named/libstdcpp/src/io-inst.cc",
+      "named/libstdcpp/src/limits.cc",
+      "named/libstdcpp/src/locale.cc",
+      "named/libstdcpp/src/localename.cc",
+      "named/libstdcpp/src/sstream-inst.cc",
+      "named/libstdcpp/src/stdexcept.cc",
+      "named/libstdcpp/src/stl-inst.cc",
+      "named/libstdcpp/src/string-inst.cc",
+      "named/libstdcpp/src/valarray-inst.cc",
+      "named/libstdcpp/src/vterminate.cc",
+      "named/libstdcpp/src/wstring-inst.cc",
+      "named/libstdcpp/src/globals.cc",
+      "named/libstdcpp/src/ios.cc",
+      "named/libstdcpp/src/istream-inst.cc",
+      "named/libstdcpp/src/locale-inst.cc",
+      "named/libstdcpp/src/misc-inst.cc",
+      "named/libstdcpp/src/ostream-inst.cc",
+      "named/libstdcpp/src/streambuf-inst.cc"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -DIN_GLIBCPP_V3 -D_GLIBCPP_RESOLVE_LIB_DEFECTS -D_GLIBCPP_USE_LONG_LONG -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int -D_GLIBCPP_FULLY_COMPLIANT_HEADERS",
+    "include": [
+      "named/libstdcpp/include",
+      "named/libstdcpp/src",
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/libstdcpp"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/ctype/isalnum.c",
+      "named/newlib/libc/ctype/isalpha.c",
+      "named/newlib/libc/ctype/isspace.c",
+      "named/newlib/libc/ctype/tolower.c",
+      "named/newlib/libc/errno/errno.c",
+      "named/newlib/libc/locale/locale.c",
+      "named/newlib/libc/reent/closer.c",
+      "named/newlib/libc/reent/fstatr.c",
+      "named/newlib/libc/reent/lseekr.c",
+      "named/newlib/libc/reent/openr.c",
+      "named/newlib/libc/reent/readr.c",
+      "named/newlib/libc/reent/reent.c",
+      "named/newlib/libc/reent/sbrkr.c",
+      "named/newlib/libc/reent/signalr.c",
+      "named/newlib/libc/reent/timer.c",
+      "named/newlib/libc/reent/writer.c",
+      "named/newlib/libc/signal/signal.c",
+      "named/newlib/libc/stdio/fclose.c",
+      "named/newlib/libc/stdio/ferror.c",
+      "named/newlib/libc/stdio/fflush.c",
+      "named/newlib/libc/stdio/fgets.c",
+      "named/newlib/libc/stdio/fileno.c",
+      "named/newlib/libc/stdio/findfp.c",
+      "named/newlib/libc/stdio/flags.c",
+      "named/newlib/libc/stdio/fopen.c",
+      "named/newlib/libc/stdio/fprintf.c",
+      "named/newlib/libc/stdio/fputc.c",
+      "named/newlib/libc/stdio/fputs.c",
+      "named/newlib/libc/stdio/fread.c",
+      "named/newlib/libc/stdio/fseek.c",
+      "named/newlib/libc/stdio/ftell.c",
+      "named/newlib/libc/stdio/fvwrite.c",
+      "named/newlib/libc/stdio/fwalk.c",
+      "named/newlib/libc/stdio/fwrite.c",
+      "named/newlib/libc/stdio/getc.c",
+      "named/newlib/libc/stdio/makebuf.c",
+      "named/newlib/libc/stdio/printf.c",
+      "named/newlib/libc/stdio/puts.c",
+      "named/newlib/libc/stdio/refill.c",
+      "named/newlib/libc/stdio/rget.c",
+      "named/newlib/libc/stdio/snprintf.c",
+      "named/newlib/libc/stdio/sprintf.c",
+      "named/newlib/libc/stdio/sscanf.c",
+      "named/newlib/libc/stdio/stdio.c",
+      "named/newlib/libc/stdio/ungetc.c",
+      "named/newlib/libc/stdio/vfprintf.c",
+      "named/newlib/libc/stdio/vfscanf.c",
+      "named/newlib/libc/stdio/vprintf.c",
+      "named/newlib/libc/stdio/wbuf.c",
+      "named/newlib/libc/stdio/wsetup.c",
+      "named/newlib/libc/stdlib/abs.c",
+      "named/newlib/libc/stdlib/atexit.c",
+      "named/newlib/libc/stdlib/atoi.c",
+      "named/newlib/libc/stdlib/bsearch.c",
+      "named/newlib/libc/stdlib/dtoa.c",
+      "named/newlib/libc/stdlib/exit.c",
+      "named/newlib/libc/stdlib/malign.c",
+      "named/newlib/libc/stdlib/malloc.c",
+      "named/newlib/libc/stdlib/mbtowc_r.c",
+      "named/newlib/libc/stdlib/mprec.c",
+      "named/newlib/libc/stdlib/qsort.c",
+      "named/newlib/libc/stdlib/rand.c",
+      "named/newlib/libc/stdlib/realloc.c",
+      "named/newlib/libc/stdlib/strtod.c",
+      "named/newlib/libc/stdlib/strtol.c",
+      "named/newlib/libc/stdlib/strtoul.c",
+      "named/newlib/libc/string/strcoll.c",
+      "named/newlib/libc/string/strcspn.c",
+      "named/newlib/libc/string/strerror.c",
+      "named/newlib/libc/string/strpbrk.c",
+      "named/newlib/libc/string/strrchr.c",
+      "named/newlib/libc/string/strstr.c",
+      "named/newlib/libc/string/strxfrm.c",
+      "named/newlib/libc/string/u_strerr.c",
+      "named/newlib/libc/time/clock.c",
+      "named/newlib/libc/time/strftime.c",
+      "named/newlib/libm/common/s_copysign.c",
+      "named/newlib/libm/common/s_expm1.c",
+      "named/newlib/libm/common/s_finite.c",
+      "named/newlib/libm/common/s_modf.c",
+      "named/newlib/libm/common/s_scalbn.c",
+      "named/newlib/libm/common/sf_copysign.c",
+      "named/newlib/libm/common/sf_finite.c",
+      "named/newlib/libm/common/sf_scalbn.c",
+      "named/newlib/libm/math/e_acos.c",
+      "named/newlib/libm/math/e_asin.c",
+      "named/newlib/libm/math/e_atan2.c",
+      "named/newlib/libm/math/e_cosh.c",
+      "named/newlib/libm/math/e_exp.c",
+      "named/newlib/libm/math/e_fmod.c",
+      "named/newlib/libm/math/e_log.c",
+      "named/newlib/libm/math/e_log10.c",
+      "named/newlib/libm/math/e_pow.c",
+      "named/newlib/libm/math/e_rem_pio2.c",
+      "named/newlib/libm/math/e_sinh.c",
+      "named/newlib/libm/math/e_sqrt.c",
+      "named/newlib/libm/math/ef_acos.c",
+      "named/newlib/libm/math/ef_exp.c",
+      "named/newlib/libm/math/ef_log.c",
+      "named/newlib/libm/math/ef_log10.c",
+      "named/newlib/libm/math/ef_pow.c",
+      "named/newlib/libm/math/ef_rem_pio2.c",
+      "named/newlib/libm/math/ef_sqrt.c",
+      "named/newlib/libm/math/k_cos.c",
+      "named/newlib/libm/math/k_rem_pio2.c",
+      "named/newlib/libm/math/k_sin.c",
+      "named/newlib/libm/math/k_tan.c",
+      "named/newlib/libm/math/kf_cos.c",
+      "named/newlib/libm/math/kf_rem_pio2.c",
+      "named/newlib/libm/math/kf_sin.c",
+      "named/newlib/libm/math/kf_tan.c",
+      "named/newlib/libm/math/s_atan.c",
+      "named/newlib/libm/math/s_ceil.c",
+      "named/newlib/libm/math/s_cos.c",
+      "named/newlib/libm/math/s_fabs.c",
+      "named/newlib/libm/math/s_floor.c",
+      "named/newlib/libm/math/s_frexp.c",
+      "named/newlib/libm/math/s_isinf.c",
+      "named/newlib/libm/math/s_isnan.c",
+      "named/newlib/libm/math/s_ldexp.c",
+      "named/newlib/libm/math/s_sin.c",
+      "named/newlib/libm/math/s_tan.c",
+      "named/newlib/libm/math/s_tanh.c",
+      "named/newlib/libm/math/sf_atan.c",
+      "named/newlib/libm/math/sf_ceil.c",
+      "named/newlib/libm/math/sf_cos.c",
+      "named/newlib/libm/math/sf_fabs.c",
+      "named/newlib/libm/math/sf_floor.c",
+      "named/newlib/libm/math/sf_frexp.c",
+      "named/newlib/libm/math/sf_ldexp.c",
+      "named/newlib/libm/math/sf_sin.c",
+      "named/newlib/libm/math/sf_tan.c",
+      "named/newlib/libm/math/w_acos.c",
+      "named/newlib/libm/math/w_asin.c",
+      "named/newlib/libm/math/w_atan2.c",
+      "named/newlib/libm/math/w_cosh.c",
+      "named/newlib/libm/math/w_exp.c",
+      "named/newlib/libm/math/w_fmod.c",
+      "named/newlib/libm/math/w_log.c",
+      "named/newlib/libm/math/w_log10.c",
+      "named/newlib/libm/math/w_sinh.c",
+      "named/newlib/libm/math/wf_exp.c",
+      "named/newlib/libm/math/wf_log.c",
+      "named/newlib/libm/math/wf_log10.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -fno-builtin -D__mips_eabi -D__mips_single_float -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int -DMISSING_SYSCALL_NAMES -D_IEEE_LIBM",
+    "include": [
+      "named/newlib/libm/common",
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/newlib"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/mallocr.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -fno-builtin -DINTERNAL_NEWLIB -DDEFINE_MALLOC -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/newlib"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/freer.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -fno-builtin -DINTERNAL_NEWLIB -DDEFINE_FREE -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/newlib"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/reallocr.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -fno-builtin -DINTERNAL_NEWLIB -DDEFINE_REALLOC -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/newlib"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/callocr.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -fno-builtin -DINTERNAL_NEWLIB -DDEFINE_CALLOC -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/newlib"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/memalignr.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O2 -G0 -fno-builtin -DINTERNAL_NEWLIB -DDEFINE_MEMALIGN -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/newlib"
+    ]
+  },
+  {
+    "files": [
+      "named/fftw/api/apiplan.c",
+      "named/fftw/api/configure.c",
+      "named/fftw/api/execute-dft-c2r.c",
+      "named/fftw/api/execute-dft-r2c.c",
+      "named/fftw/api/execute-dft.c",
+      "named/fftw/api/execute-r2r.c",
+      "named/fftw/api/execute-split-dft-c2r.c",
+      "named/fftw/api/execute-split-dft-r2c.c",
+      "named/fftw/api/execute-split-dft.c",
+      "named/fftw/api/execute.c",
+      "named/fftw/api/export-wisdom-to-file.c",
+      "named/fftw/api/export-wisdom-to-string.c",
+      "named/fftw/api/export-wisdom.c",
+      "named/fftw/api/extract-reim.c",
+      "named/fftw/api/f77api.c",
+      "named/fftw/api/flops.c",
+      "named/fftw/api/forget-wisdom.c",
+      "named/fftw/api/import-system-wisdom.c",
+      "named/fftw/api/import-wisdom-from-file.c",
+      "named/fftw/api/import-wisdom-from-string.c",
+      "named/fftw/api/import-wisdom.c",
+      "named/fftw/api/malloc.c",
+      "named/fftw/api/map-r2r-kind.c",
+      "named/fftw/api/mapflags.c",
+      "named/fftw/api/mkprinter-file.c",
+      "named/fftw/api/mktensor-iodims.c",
+      "named/fftw/api/mktensor-rowmajor.c",
+      "named/fftw/api/plan-dft-1d.c",
+      "named/fftw/api/plan-dft-2d.c",
+      "named/fftw/api/plan-dft-3d.c",
+      "named/fftw/api/plan-dft-c2r-1d.c",
+      "named/fftw/api/plan-dft-c2r-2d.c",
+      "named/fftw/api/plan-dft-c2r-3d.c",
+      "named/fftw/api/plan-dft-c2r.c",
+      "named/fftw/api/plan-dft-r2c-1d.c",
+      "named/fftw/api/plan-dft-r2c-2d.c",
+      "named/fftw/api/plan-dft-r2c-3d.c",
+      "named/fftw/api/plan-dft-r2c.c",
+      "named/fftw/api/plan-dft.c",
+      "named/fftw/api/plan-guru-dft-c2r.c",
+      "named/fftw/api/plan-guru-dft-r2c.c",
+      "named/fftw/api/plan-guru-dft.c",
+      "named/fftw/api/plan-guru-r2r.c",
+      "named/fftw/api/plan-guru-split-dft-c2r.c",
+      "named/fftw/api/plan-guru-split-dft-r2c.c",
+      "named/fftw/api/plan-guru-split-dft.c",
+      "named/fftw/api/plan-many-dft-c2r.c",
+      "named/fftw/api/plan-many-dft-r2c.c",
+      "named/fftw/api/plan-many-dft.c",
+      "named/fftw/api/plan-many-r2r.c",
+      "named/fftw/api/plan-r2r-1d.c",
+      "named/fftw/api/plan-r2r-2d.c",
+      "named/fftw/api/plan-r2r-3d.c",
+      "named/fftw/api/plan-r2r.c",
+      "named/fftw/api/print-plan.c",
+      "named/fftw/api/rdft2-pad.c",
+      "named/fftw/api/the-planner.c",
+      "named/fftw/api/version.c",
+      "named/fftw/dft/bluestein.c",
+      "named/fftw/dft/buffered.c",
+      "named/fftw/dft/codelets/n.c",
+      "named/fftw/dft/codelets/standard/codlist.c",
+      "named/fftw/dft/codelets/standard/n1_10.c",
+      "named/fftw/dft/codelets/standard/n1_11.c",
+      "named/fftw/dft/codelets/standard/n1_12.c",
+      "named/fftw/dft/codelets/standard/n1_13.c",
+      "named/fftw/dft/codelets/standard/n1_14.c",
+      "named/fftw/dft/codelets/standard/n1_15.c",
+      "named/fftw/dft/codelets/standard/n1_16.c",
+      "named/fftw/dft/codelets/standard/n1_2.c",
+      "named/fftw/dft/codelets/standard/n1_3.c",
+      "named/fftw/dft/codelets/standard/n1_32.c",
+      "named/fftw/dft/codelets/standard/n1_4.c",
+      "named/fftw/dft/codelets/standard/n1_5.c",
+      "named/fftw/dft/codelets/standard/n1_6.c",
+      "named/fftw/dft/codelets/standard/n1_64.c",
+      "named/fftw/dft/codelets/standard/n1_7.c",
+      "named/fftw/dft/codelets/standard/n1_8.c",
+      "named/fftw/dft/codelets/standard/n1_9.c",
+      "named/fftw/dft/codelets/standard/q1_2.c",
+      "named/fftw/dft/codelets/standard/q1_3.c",
+      "named/fftw/dft/codelets/standard/q1_4.c",
+      "named/fftw/dft/codelets/standard/q1_5.c",
+      "named/fftw/dft/codelets/standard/q1_6.c",
+      "named/fftw/dft/codelets/standard/q1_8.c",
+      "named/fftw/dft/codelets/standard/t1_10.c",
+      "named/fftw/dft/codelets/standard/t1_12.c",
+      "named/fftw/dft/codelets/standard/t1_15.c",
+      "named/fftw/dft/codelets/standard/t1_16.c",
+      "named/fftw/dft/codelets/standard/t1_2.c",
+      "named/fftw/dft/codelets/standard/t1_3.c",
+      "named/fftw/dft/codelets/standard/t1_32.c",
+      "named/fftw/dft/codelets/standard/t1_4.c",
+      "named/fftw/dft/codelets/standard/t1_5.c",
+      "named/fftw/dft/codelets/standard/t1_6.c",
+      "named/fftw/dft/codelets/standard/t1_64.c",
+      "named/fftw/dft/codelets/standard/t1_7.c",
+      "named/fftw/dft/codelets/standard/t1_8.c",
+      "named/fftw/dft/codelets/standard/t1_9.c",
+      "named/fftw/dft/codelets/standard/t2_16.c",
+      "named/fftw/dft/codelets/standard/t2_32.c",
+      "named/fftw/dft/codelets/standard/t2_4.c",
+      "named/fftw/dft/codelets/standard/t2_64.c",
+      "named/fftw/dft/codelets/standard/t2_8.c",
+      "named/fftw/dft/codelets/t.c",
+      "named/fftw/dft/conf.c",
+      "named/fftw/dft/ct.c",
+      "named/fftw/dft/ctsq.c",
+      "named/fftw/dft/dftw-direct.c",
+      "named/fftw/dft/dftw-generic.c",
+      "named/fftw/dft/dftw-genericbuf.c",
+      "named/fftw/dft/direct.c",
+      "named/fftw/dft/generic.c",
+      "named/fftw/dft/indirect-transpose.c",
+      "named/fftw/dft/indirect.c",
+      "named/fftw/dft/k7/codelets/codlist.c",
+      "named/fftw/dft/k7/k7.c",
+      "named/fftw/dft/kdft-dif.c",
+      "named/fftw/dft/kdft-difsq.c",
+      "named/fftw/dft/kdft-dit.c",
+      "named/fftw/dft/kdft.c",
+      "named/fftw/dft/nop.c",
+      "named/fftw/dft/plan.c",
+      "named/fftw/dft/problem.c",
+      "named/fftw/dft/rader.c",
+      "named/fftw/dft/rank-geq2.c",
+      "named/fftw/dft/solve.c",
+      "named/fftw/dft/vrank-geq1.c",
+      "named/fftw/dft/zero.c",
+      "named/fftw/kernel/align.c",
+      "named/fftw/kernel/alloc.c",
+      "named/fftw/kernel/assert.c",
+      "named/fftw/kernel/awake.c",
+      "named/fftw/kernel/buffered.c",
+      "named/fftw/kernel/cpy1d.c",
+      "named/fftw/kernel/cpy2d-pair.c",
+      "named/fftw/kernel/cpy2d.c",
+      "named/fftw/kernel/ct.c",
+      "named/fftw/kernel/debug.c",
+      "named/fftw/kernel/hash.c",
+      "named/fftw/kernel/iabs.c",
+      "named/fftw/kernel/kalloc.c",
+      "named/fftw/kernel/md5-1.c",
+      "named/fftw/kernel/md5.c",
+      "named/fftw/kernel/minmax.c",
+      "named/fftw/kernel/ops.c",
+      "named/fftw/kernel/pickdim.c",
+      "named/fftw/kernel/plan.c",
+      "named/fftw/kernel/planner.c",
+      "named/fftw/kernel/primes.c",
+      "named/fftw/kernel/print.c",
+      "named/fftw/kernel/problem.c",
+      "named/fftw/kernel/rader.c",
+      "named/fftw/kernel/scan.c",
+      "named/fftw/kernel/solver.c",
+      "named/fftw/kernel/solvtab.c",
+      "named/fftw/kernel/stride.c",
+      "named/fftw/kernel/tensor.c",
+      "named/fftw/kernel/tensor1.c",
+      "named/fftw/kernel/tensor2.c",
+      "named/fftw/kernel/tensor4.c",
+      "named/fftw/kernel/tensor5.c",
+      "named/fftw/kernel/tensor7.c",
+      "named/fftw/kernel/tensor8.c",
+      "named/fftw/kernel/tensor9.c",
+      "named/fftw/kernel/tile2d.c",
+      "named/fftw/kernel/timer.c",
+      "named/fftw/kernel/transpose.c",
+      "named/fftw/kernel/trig.c",
+      "named/fftw/kernel/twiddle.c",
+      "named/fftw/rdft/buffered.c",
+      "named/fftw/rdft/buffered2.c",
+      "named/fftw/rdft/codelets/hc2r.c",
+      "named/fftw/rdft/codelets/hc2r/codlist.c",
+      "named/fftw/rdft/codelets/hc2r/hb_10.c",
+      "named/fftw/rdft/codelets/hc2r/hb_12.c",
+      "named/fftw/rdft/codelets/hc2r/hb_15.c",
+      "named/fftw/rdft/codelets/hc2r/hb_16.c",
+      "named/fftw/rdft/codelets/hc2r/hb_2.c",
+      "named/fftw/rdft/codelets/hc2r/hb_3.c",
+      "named/fftw/rdft/codelets/hc2r/hb_32.c",
+      "named/fftw/rdft/codelets/hc2r/hb_4.c",
+      "named/fftw/rdft/codelets/hc2r/hb_5.c",
+      "named/fftw/rdft/codelets/hc2r/hb_6.c",
+      "named/fftw/rdft/codelets/hc2r/hb_64.c",
+      "named/fftw/rdft/codelets/hc2r/hb_7.c",
+      "named/fftw/rdft/codelets/hc2r/hb_8.c",
+      "named/fftw/rdft/codelets/hc2r/hb_9.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_10.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_12.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_15.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_16.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_2.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_3.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_32.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_4.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_5.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_6.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_64.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_7.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_8.c",
+      "named/fftw/rdft/codelets/hc2r/hc2rIII_9.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_10.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_11.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_12.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_128.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_13.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_14.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_15.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_16.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_3.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_32.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_4.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_5.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_6.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_64.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_7.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_8.c",
+      "named/fftw/rdft/codelets/hc2r/hc2r_9.c",
+      "named/fftw/rdft/codelets/hfb.c",
+      "named/fftw/rdft/codelets/r2hc.c",
+      "named/fftw/rdft/codelets/r2hc/codlist.c",
+      "named/fftw/rdft/codelets/r2hc/hf2_16.c",
+      "named/fftw/rdft/codelets/r2hc/hf2_32.c",
+      "named/fftw/rdft/codelets/r2hc/hf2_4.c",
+      "named/fftw/rdft/codelets/r2hc/hf2_64.c",
+      "named/fftw/rdft/codelets/r2hc/hf2_8.c",
+      "named/fftw/rdft/codelets/r2hc/hf_10.c",
+      "named/fftw/rdft/codelets/r2hc/hf_12.c",
+      "named/fftw/rdft/codelets/r2hc/hf_15.c",
+      "named/fftw/rdft/codelets/r2hc/hf_16.c",
+      "named/fftw/rdft/codelets/r2hc/hf_2.c",
+      "named/fftw/rdft/codelets/r2hc/hf_3.c",
+      "named/fftw/rdft/codelets/r2hc/hf_32.c",
+      "named/fftw/rdft/codelets/r2hc/hf_4.c",
+      "named/fftw/rdft/codelets/r2hc/hf_5.c",
+      "named/fftw/rdft/codelets/r2hc/hf_6.c",
+      "named/fftw/rdft/codelets/r2hc/hf_64.c",
+      "named/fftw/rdft/codelets/r2hc/hf_7.c",
+      "named/fftw/rdft/codelets/r2hc/hf_8.c",
+      "named/fftw/rdft/codelets/r2hc/hf_9.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_10.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_12.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_15.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_16.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_2.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_3.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_32.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_4.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_5.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_6.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_64.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_7.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_8.c",
+      "named/fftw/rdft/codelets/r2hc/r2hcII_9.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_10.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_11.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_12.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_128.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_13.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_14.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_15.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_16.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_2.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_3.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_32.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_4.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_5.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_6.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_64.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_7.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_8.c",
+      "named/fftw/rdft/codelets/r2hc/r2hc_9.c",
+      "named/fftw/rdft/codelets/r2r.c",
+      "named/fftw/rdft/codelets/r2r/codlist.c",
+      "named/fftw/rdft/codelets/r2r/e01_8.c",
+      "named/fftw/rdft/codelets/r2r/e10_8.c",
+      "named/fftw/rdft/conf.c",
+      "named/fftw/rdft/dft-r2hc.c",
+      "named/fftw/rdft/dht-r2hc.c",
+      "named/fftw/rdft/dht-rader.c",
+      "named/fftw/rdft/direct.c",
+      "named/fftw/rdft/direct2.c",
+      "named/fftw/rdft/generic.c",
+      "named/fftw/rdft/hc2hc-common.c",
+      "named/fftw/rdft/hc2hc-direct.c",
+      "named/fftw/rdft/hc2hc-directbuf.c",
+      "named/fftw/rdft/hc2hc-generic.c",
+      "named/fftw/rdft/hc2hc.c",
+      "named/fftw/rdft/indirect.c",
+      "named/fftw/rdft/khc2hc.c",
+      "named/fftw/rdft/khc2r.c",
+      "named/fftw/rdft/kr2hc.c",
+      "named/fftw/rdft/kr2r.c",
+      "named/fftw/rdft/nop.c",
+      "named/fftw/rdft/nop2.c",
+      "named/fftw/rdft/plan.c",
+      "named/fftw/rdft/plan2.c",
+      "named/fftw/rdft/problem.c",
+      "named/fftw/rdft/problem2.c",
+      "named/fftw/rdft/rank-geq2-rdft2.c",
+      "named/fftw/rdft/rank-geq2.c",
+      "named/fftw/rdft/rank0-rdft2.c",
+      "named/fftw/rdft/rank0.c",
+      "named/fftw/rdft/rdft-dht.c",
+      "named/fftw/rdft/rdft2-inplace-strides.c",
+      "named/fftw/rdft/rdft2-radix2.c",
+      "named/fftw/rdft/rdft2-strides.c",
+      "named/fftw/rdft/rdft2-tensor-max-index.c",
+      "named/fftw/rdft/solve.c",
+      "named/fftw/rdft/solve2.c",
+      "named/fftw/rdft/vrank-geq1-rdft2.c",
+      "named/fftw/rdft/vrank-geq1.c",
+      "named/fftw/rdft/vrank3-transpose.c",
+      "named/fftw/reodft/conf.c",
+      "named/fftw/reodft/redft00e-r2hc-pad.c",
+      "named/fftw/reodft/redft00e-r2hc.c",
+      "named/fftw/reodft/reodft00e-splitradix.c",
+      "named/fftw/reodft/reodft010e-r2hc.c",
+      "named/fftw/reodft/reodft11e-r2hc-odd.c",
+      "named/fftw/reodft/reodft11e-r2hc.c",
+      "named/fftw/reodft/reodft11e-radix2.c",
+      "named/fftw/reodft/rodft00e-r2hc-pad.c",
+      "named/fftw/reodft/rodft00e-r2hc.c"
+    ],
+    "cpp": "ee-gcc3.2-030926/bin/ee-gcc",
+    "cc1": "ee-gcc3.2-030926/lib/gcc-lib/ee/3.2-ee-030926/cc1",
+    "as": "ee-gcc3.2-030926/ee/bin/as",
+    "cflags": "-O0 -G8 -DHAVE_CONFIG_H -DHAVE_ALLOCA=1 -Dmips -DMIPSEL -DR5900 -D__ee__ -D__mips__ -D__MIPSEL__ -D__R5900__ -D__mips=3 -D__mips64 -U__SIZE_TYPE__ -D__SIZE_TYPE__=unsigned -U__PTRDIFF_TYPE__ -D__PTRDIFF_TYPE__=int -U__WCHAR_TYPE__ -D__WCHAR_TYPE__=int",
+    "include": [
+      "named/fftw/kernel",
+      "named/fftw/dft",
+      "named/fftw/dft/codelets",
+      "named/fftw/dft/codelets/standard",
+      "named/fftw/rdft",
+      "named/fftw/rdft/codelets",
+      "named/fftw/rdft/codelets/r2hc",
+      "named/fftw/rdft/codelets/hc2r",
+      "named/fftw/rdft/codelets/r2r",
+      "named/fftw/reodft",
+      "named/fftw/api",
+      "named/fftw/simd",
+      "named/gcc32/include",
+      "named/newlib/include",
+      "named/fftw"
+    ]
+  }
+]
