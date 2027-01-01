@@ -6,6 +6,7 @@
 #include "fmod/ZoeSoundFmodConstants.h"
 #include "library.h"
 #include "fmod_event_calls.h"
+#include "fmod_errors.h"
 #include "fmod/ps2/ZoeSoundSystem.h"
 #include "fmod/ZoeSoundEvent.h"
 #include "fmod/ZoeSoundErrors.h"

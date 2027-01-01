@@ -28,7 +28,7 @@
   <img src="docs/readme/how-it-works-light.svg" alt="The source is compiled again with Sony's GCC 3.2 and compared with the original, function by function." width="100%">
 </picture>
 
-**All code that was built without optimisation is done but for [13 functions](#open-functions): 7,009 of 7,022 functions, 2,176,848 of 2,182,120 bytes.** Of the game's own code 2,419 of 2,420 functions match (822,860 of 823,384 bytes). The engine's unoptimised code is complete: 492 of 492 functions, 79,696 bytes.
+**All code that was built without optimisation is done but for [11 functions](#open-functions): 7,011 of 7,022 functions, 2,179,856 of 2,182,120 bytes.** Of the game's own code 2,419 of 2,420 functions match (822,860 of 823,384 bytes). The engine's unoptimised code is complete: 492 of 492 functions, 79,696 bytes.
 
 **The program is not finished.** FMOD, Bink, most of Sony's code and the optimised part of the engine aren't written. Optimised code that is not matched comes to 5,274 functions, 1,195,524 bytes, of which FMOD has 3,155 (681,624), Bink 213 (86,528), Sony's libraries and shell 363 (85,856) and the engine 809 (103,608): see [what is not done](#not-done).
 
@@ -53,7 +53,7 @@ You need your own copy of the game. Run the commands below from the root of the 
 
 3. You need Python 3 with the package `capstone`. Run `python tools/extract.py`: it writes the generated headers and lists, and the class sizes. Then `python tools/build.py --types`: every class must have its original size.
 4. `python tools/compare.py` compares the game and the engine. It must end with `2419 of 2420 functions match, 822860 of 823384 bytes; 1 differences` and exit code 1, because one function is open.
-5. For the libraries, add the tools below, then run `python tools/named.py` (`3486 of 4111 functions match, 1,204,808 of 1,407,916 bytes`) and `python tools/emitted.py` (`2915 of 2927 functions match, 409,732 of 414,480 bytes`). Both end with exit code 1 while functions are open.
+5. For the libraries, add the tools below, then run `python tools/named.py` (`3486 of 4111 functions match, 1,204,808 of 1,407,916 bytes`) and `python tools/emitted.py` (`2917 of 2927 functions match, 412,740 of 414,480 bytes`). Both end with exit code 1 while functions are open.
 
 <details>
 <summary><b>Library tools and SHA-1 checksums</b></summary>
@@ -102,11 +102,11 @@ A function counts as matched when it has the same instructions as the original a
 
 <img src="docs/status.svg" alt="Listed functions by address and by source folder" width="780">
 
-<!-- status:figures -->Game code: 2,419 of 2,420 functions (99.96%), 822,860 of 823,384 bytes (99.94%). Engine, without optimisation: 492 of 492 functions (100%), 79,696 of 79,696 bytes (100%). From templates and headers: 3,072 of 3,073 functions (99.97%), 433,632 of 434,792 bytes (99.73%). Libraries: 3,486 of 4,115 functions (84.71%), 1,204,808 of 1,411,024 bytes (85.39%). Not written yet: 0 of 4,656 functions (0.00%), 0 of 992,896 bytes (0.00%).
+<!-- status:figures -->Game code: 2,419 of 2,420 functions (99.96%), 822,860 of 823,384 bytes (99.94%). Engine, without optimisation: 492 of 492 functions (100%), 79,696 of 79,696 bytes (100%). From templates and headers: 3,072 of 3,073 functions (99.97%), 433,632 of 434,792 bytes (99.73%). Libraries: 3,488 of 4,115 functions (84.76%), 1,207,816 of 1,411,024 bytes (85.60%). Not written yet: 0 of 4,656 functions (0.00%), 0 of 992,896 bytes (0.00%).
 
-Green means matched and yellow-green means open. The map and `tools/progress_report.py` cover the whole program: the game's code, the engine's unoptimised code, what the compiler made from templates and headers, the libraries that have source here, and **the code that nobody has written yet**, 4,656 functions of 992,896 bytes, nearly all of it optimised. In all, 9,469 of 14,756 functions match (64.17%), 2,540,996 of 3,741,792 bytes (67.91%).
+Green means matched and yellow-green means open. The map and `tools/progress_report.py` cover the whole program: the game's code, the engine's unoptimised code, what the compiler made from templates and headers, the libraries that have source here, and **the code that nobody has written yet**, 4,656 functions of 992,896 bytes, nearly all of it optimised. In all, 9,471 of 14,756 functions match (64.18%), 2,544,004 of 3,741,792 bytes (67.99%).
 
-These groups are cut differently from the tools' output. `named.py` counts 4,111 library functions. The 4,115 here have 4 more that only `emitted.py` lists: 2 of FMOD and 2 of the SingStar microphone code, all open. "From templates and headers" is the 157 functions and the 2,927 of `emitted.py`, without 11 open library functions, which count under the libraries.
+These groups are cut differently from the tools' output. `named.py` counts 4,111 library functions. The 4,115 here have 4 more that only `emitted.py` lists: 2 of FMOD, which match, and 2 of the SingStar microphone code, which are open. "From templates and headers" is the 157 functions and the 2,927 of `emitted.py`, without 11 library functions (9 of them open), which count under the libraries.
 
 The report runs without the game and the compilers, from the lists in `config/`. `tools/compare.py`, `named.py` and `emitted.py` prove them. No file of `src/` links as a whole into the original's bytes yet (`tools/link.py`), so the report marks none as complete.
 
@@ -122,16 +122,16 @@ FFTW and two more sets are built without optimisation, besides the game and the 
 | The engine (`compare.py`) | 492, 79,696 | 492, 79,696 |
 | FFTW (`named.py`) | 1,026, 840,660 | 1,026, 840,660 |
 | Written by the compiler into the game's files (`emitted.py`) | 157, 23,900 | 157, 23,900 |
-| Code emitted with other code (`emitted.py`) | 2,915, 409,732 | 2,927, 414,480 |
-| **Together** | **7,009, 2,176,848** | **7,022, 2,182,120** |
+| Code emitted with other code (`emitted.py`) | 2,917, 412,740 | 2,927, 414,480 |
+| **Together** | **7,011, 2,179,856** | **7,022, 2,182,120** |
 
 <a id="open-functions"></a>
 
-The 13 that are open:
+The 11 that are open:
 
 - `Profile_Space::Profile::SingleTableInsertScore` of the game (`Profile/profile.cpp`).
 - One template of the C++ library, `vector<char>::_M_fill_insert`.
-- 5 of TinyXML, 2 of FMOD (`FMOD_ErrorString`), 2 of newlib (`sqrtf`) and 2 of the SingStar microphone code.
+- 5 of TinyXML, 2 of newlib (`sqrtf`) and 2 of the SingStar microphone code.
 
 [NOTES.md](NOTES.md) says what differs.
 
@@ -169,7 +169,7 @@ The libraries were told apart by names and by their neighbours in the executable
 
 - **The game** (`src/`): classes, functions, variables and file names come from the debug records in the executable.
 - **The engine** (`engine/`): the memory card files have full records, so their names are the original's. The sound files have none: their class layouts come from the code, names from assertion texts and local symbols are the original's, and the others are ours (many marked `// our name`).
-- **FMOD and Sony:** names of functions, types, structure members and constants are those of FMOD Ex's and Sony's public interfaces. The declarations that hold them were written for this project; the names were not compared with the makers' headers.
+- **FMOD and Sony:** names of functions, types, structure members and constants are those of FMOD Ex's and Sony's public interfaces. The declarations that hold them were written for this project. FMOD's names were checked against the public headers of FMOD Ex 4.13, except those of its event system and its SPU2 functions, which those headers don't have, and one result; the game has 4.16. Sony's were not compared with its headers.
 - **Ours:** some members of `glScene` classes (`config/fixes.json`), and the parameter names and most types of the C functions in `include/library.h`.
 
 [NOTES.md](NOTES.md) has the evidence.

@@ -105,7 +105,7 @@ Forms that `AGENTS.md` would not allow, kept because the original's instructions
 
 **Before any code is left out of this project, for whatever reason, the project's owner has to be asked.** That goes for people and for AI agents alike.
 
-`config/left_out.csv` names every function of the executable outside of the game's own source, and what it belonged to when first classified. The engine's functions without optimisation, which it includes, are now written (`config/engine.csv`). What is left of all the code that is not the game's is optimised, but for the 12 functions under "Code emitted with other code".
+`config/left_out.csv` names every function of the executable outside of the game's own source, and what it belonged to when first classified. The engine's functions without optimisation, which it includes, are now written (`config/engine.csv`). What is left of all the code that is not the game's is optimised, but for the 10 functions under "Code emitted with other code".
 
 | optimised code that is not matched | functions | bytes |
 |---|---:|---:|
@@ -131,7 +131,7 @@ The libraries were told apart by names and by their neighbours in the executable
 - **Counting:** `config/engine.csv` lists the 492 functions built without optimisation, at 492 addresses: many are one inline function that several files have a copy of. `extract.py` puts them into `config/functions.csv` with the kind `engine`. A function matches when one of our objects has it right, that of the original's file first. A `static` function of a header is looked for in the file that had it, and a copy in a file that had none is a difference.
 - **Data:** `compare.py` compares variables, virtual tables and the CRC table. The constants of the sound files are compared one file at a time with the names that the executable's symbol table gives for that file. Variables of the memory card files without a symbol of their own are in `config/engine_variables.csv`, with addresses from the debug records.
 - **Names:** the memory card files have full records, so their names are the original's. The sound files have none: their class layouts are from the code, names from assertion texts and local symbols are the original's, and the others are ours, many marked `// our name`.
-- **FMOD and Sony:** names of functions, types, structure members and constants are those of FMOD Ex's and Sony's public interfaces (`fmod_event_calls.h`, `fmod/ZoeSoundFmodConstants.h`, `mc_sony.h`). The declarations are written for this project. Values, offsets and types agree with the executable; the names were not compared with the makers' headers. What supports them: the symbols and mangled names have the functions and types such as `FMOD_CREATESOUNDEXINFO`, `FMOD_SOUND_FORMAT`, `FMOD_CHANNELINDEX` and `FMOD_EVENT_RESOURCE`, FMOD's error texts have `FMOD_HARDWARE` and `FMOD_CREATECOMPRESSEDSAMPLE`, and FMOD's own start-up code does with the three `FMOD_INIT_PS2_` bits what their names say. Ours are two numbers whose FMOD name isn't certain, `kInitNoSoftwareMixer` (4, a start flag) and `kEventMode` (2, the mode an event is asked for with), the unused parts of `FMOD_CREATESOUNDEXINFO`, and the names of parameters.
+- **FMOD and Sony:** names of functions, types, structure members and constants are those of FMOD Ex's and Sony's public interfaces (`fmod_event_calls.h`, `fmod_errors.h`, `fmod/ZoeSoundFmodConstants.h`, `mc_sony.h`). The declarations are written for this project. Values, offsets and types agree with the executable. FMOD's names were checked against the public headers of FMOD Ex 4.13; the game has 4.16. Not in those headers, so not checked: the event system (`FMOD_EVENT...`, `FMOD_Event...`) and `FMOD_SPU2_...`; the functions' names are in the executable's symbols. `FMOD_Memory_Initialize` has a sixth argument in the game, and five in 4.13. Sony's were not compared with its headers. The results of `FMOD_RESULT` got their names by their texts in `FMOD_ErrorString`: 4.13 has 87 of the 88. Its text of `FMOD_ERR_SUBSOUNDS` is another one, and `FMOD_ERR_SUBSOUND_CANTMOVE` (71) is not in 4.13: the name is that of later releases, from knowledge of them and not from a header here. `kEventMode` (2, the mode an event is asked for with) is ours, and so are the names of parameters.
 - **`named/shared/sony/00/include/libmc.h`** can't be included: its types of the SIF are already in `types.h`, and its string functions lack the `throw()` of `library.h`. `mc_sony.h` repeats its directory entry with the same names.
 - **`zoeMath.h`:** the 99 files of the game whose records name `zoeMath.h` and `zoeMath_ps2_c.h` include `zoeMath.h`; each has its own copy of the `static` `operator*`. Which header of the original brought it in is not recorded: no other header of the game is in all 99 files.
 - **`MsgBox`'s messages** are `zoeMC::eMCMsg`. The game's records put the enumeration into `MsgCallbackParams`; the engine's records and the mangled name say otherwise.
@@ -169,7 +169,7 @@ The comparator follows each singleton's cleanup pointer and compares the referen
 - The source rules check for a boolean comparison once per line. Two comparisons on one line can produce just one finding.
 - Variables of a file whose name another variable has too (`interupt_was_enabled`): their values aren't compared.
 - The tables for exceptions of the engine, and a link of the game or the engine.
-- The source in `engine/` was read against the listing only in part, and its names of FMOD and Sony were not compared with their headers.
+- The source in `engine/` was read against the listing only in part, its names of Sony were not compared with Sony's headers, and those of FMOD only with 4.13's, which lack the event system and `FMOD_SPU2_...`.
 - The source in `src/` was read against the original's listing only in part. That its comments are true of the running game is not checked.
 - `include/library.h`: names of parameters and most types of the C functions come from general knowledge and from the calls. Return types `int` in `engine.h` mean "not known".
 - The members of `glScene::Node`, `Component` and `Text` (`config/fixes.json`) were found from the use; the names are ours.
@@ -216,7 +216,7 @@ The named comparison checks emitted functions and references. It does not prove 
 | C++ templates in the game's files | 2,361 / 283,724 | 1 / 1,160 | 0 |
 | C++ library helpers | 18 / 1,608 | 0 | 0 |
 | GCC threads | 74 / 5,180 | 0 | 0 |
-| TinyXML, FMOD, newlib, SingStar microphone | 0 | 1 / 104 | 10 / 3,484 |
+| TinyXML, FMOD, newlib, SingStar microphone | 2 / 3,008 | 1 / 104 | 8 / 476 |
 
 **Optimised, not counted.** 26 functions (26,680 bytes) have a frame pointer only because of `alloca` (a few of a size known at compile time): 8 of Vorbis (built with `-O3`), 14 of libstdc++ (`-O2`) and 4 of FMOD. Behind `move fp, sp` they don't store their first argument, which every function built at `-O0` does first; their arguments stay in registers and the delay slots are filled. The tool marks them `optimised`.
 
@@ -237,4 +237,4 @@ The named comparison checks emitted functions and references. It does not prove 
 **Open.**
 
 - `vector<char>::_M_fill_insert`: two instructions in the code of `max`. The original compares the values where the library calls `std::max`. With `#define max(a, b) (((a) > (b)) ? (a) : (b))` in front of `<vector>` in `data/FrontendSkin.cpp` the function matches and nothing else changes, so a header of the original probably had such a macro. It isn't in the source, because no record shows where it stood.
-- TinyXML 5, FMOD `FMOD_ErrorString` 2, `sqrt`/`sqrtf` 2 of newlib, the SingStar microphone 2.
+- TinyXML 5, `sqrt`/`sqrtf` 2 of newlib, the SingStar microphone 2.

@@ -3,12 +3,31 @@
 #ifndef FMOD_EVENT_CALLS_H
 #define FMOD_EVENT_CALLS_H
 
-// The names are those of FMOD Ex's interface. The declarations are written for this project from the calls and the mangled names in the executable, and
-// the values from the code. Parameter names are ours, and so is what is marked.
+// The names are those of FMOD Ex's interface. They are checked against the public headers of FMOD Ex 4.13 (the game has 4.16), except those of the event
+// system, FMOD_SPU2_ and FMOD_ERR_SUBSOUND_CANTMOVE, which the 4.13 headers don't have. The declarations are written for this project from the calls
+// and the mangled names in the executable, and the values from the code. Parameter names are ours.
 
 #include "types.h"
 
-enum FMOD_RESULT { FMOD_OK };
+enum FMOD_RESULT
+{
+    FMOD_OK, FMOD_ERR_ALREADYLOCKED, FMOD_ERR_BADCOMMAND, FMOD_ERR_CDDA_DRIVERS, FMOD_ERR_CDDA_INIT, FMOD_ERR_CDDA_INVALID_DEVICE,
+    FMOD_ERR_CDDA_NOAUDIO, FMOD_ERR_CDDA_NODEVICES, FMOD_ERR_CDDA_NODISC, FMOD_ERR_CDDA_READ, FMOD_ERR_CHANNEL_ALLOC, FMOD_ERR_CHANNEL_STOLEN,
+    FMOD_ERR_COM, FMOD_ERR_DMA, FMOD_ERR_DSP_CONNECTION, FMOD_ERR_DSP_FORMAT, FMOD_ERR_DSP_NOTFOUND, FMOD_ERR_DSP_RUNNING,
+    FMOD_ERR_DSP_TOOMANYCONNECTIONS, FMOD_ERR_FILE_BAD, FMOD_ERR_FILE_COULDNOTSEEK, FMOD_ERR_FILE_DISKEJECTED, FMOD_ERR_FILE_EOF,
+    FMOD_ERR_FILE_NOTFOUND, FMOD_ERR_FILE_UNWANTED, FMOD_ERR_FORMAT, FMOD_ERR_HTTP, FMOD_ERR_HTTP_ACCESS, FMOD_ERR_HTTP_PROXY_AUTH,
+    FMOD_ERR_HTTP_SERVER_ERROR, FMOD_ERR_HTTP_TIMEOUT, FMOD_ERR_INITIALIZATION, FMOD_ERR_INITIALIZED, FMOD_ERR_INTERNAL, FMOD_ERR_INVALID_ADDRESS,
+    FMOD_ERR_INVALID_FLOAT, FMOD_ERR_INVALID_HANDLE, FMOD_ERR_INVALID_PARAM, FMOD_ERR_INVALID_SPEAKER, FMOD_ERR_INVALID_VECTOR, FMOD_ERR_IRX,
+    FMOD_ERR_MAXAUDIBLE, FMOD_ERR_MEMORY, FMOD_ERR_MEMORY_CANTPOINT, FMOD_ERR_MEMORY_IOP, FMOD_ERR_MEMORY_SRAM, FMOD_ERR_NEEDS2D, FMOD_ERR_NEEDS3D,
+    FMOD_ERR_NEEDSHARDWARE, FMOD_ERR_NEEDSSOFTWARE, FMOD_ERR_NET_CONNECT, FMOD_ERR_NET_SOCKET_ERROR, FMOD_ERR_NET_URL, FMOD_ERR_NET_WOULD_BLOCK,
+    FMOD_ERR_NOTREADY, FMOD_ERR_OUTPUT_ALLOCATED, FMOD_ERR_OUTPUT_CREATEBUFFER, FMOD_ERR_OUTPUT_DRIVERCALL, FMOD_ERR_OUTPUT_ENUMERATION,
+    FMOD_ERR_OUTPUT_FORMAT, FMOD_ERR_OUTPUT_INIT, FMOD_ERR_OUTPUT_NOHARDWARE, FMOD_ERR_OUTPUT_NOSOFTWARE, FMOD_ERR_PAN, FMOD_ERR_PLUGIN,
+    FMOD_ERR_PLUGIN_INSTANCES, FMOD_ERR_PLUGIN_MISSING, FMOD_ERR_PLUGIN_RESOURCE, FMOD_ERR_RECORD, FMOD_ERR_REVERB_INSTANCE,
+    FMOD_ERR_SUBSOUND_ALLOCATED, FMOD_ERR_SUBSOUND_CANTMOVE, FMOD_ERR_SUBSOUND_MODE, FMOD_ERR_SUBSOUNDS, FMOD_ERR_TAGNOTFOUND,
+    FMOD_ERR_TOOMANYCHANNELS, FMOD_ERR_UNIMPLEMENTED, FMOD_ERR_UNINITIALIZED, FMOD_ERR_UNSUPPORTED, FMOD_ERR_UPDATE, FMOD_ERR_VERSION,
+    FMOD_ERR_EVENT_FAILED, FMOD_ERR_EVENT_INFOONLY, FMOD_ERR_EVENT_INTERNAL, FMOD_ERR_EVENT_MAXSTREAMS, FMOD_ERR_EVENT_MISMATCH,
+    FMOD_ERR_EVENT_NAMECONFLICT, FMOD_ERR_EVENT_NOTFOUND
+};
 enum FMOD_SOUND_FORMAT { FMOD_SOUND_FORMAT_PCM16 = 2, FMOD_SOUND_FORMAT_VAG = 8 };
 enum FMOD_CHANNELINDEX { FMOD_CHANNEL_FREE = -1 };
 enum FMOD_EVENT_RESOURCE { FMOD_EVENT_RESOURCE_STREAMS_AND_SAMPLES };
@@ -22,6 +41,7 @@ enum FMOD_EVENT_RESOURCE { FMOD_EVENT_RESOURCE_STREAMS_AND_SAMPLES };
 #define FMOD_OPENRAW 0x00001000
 
 // how the system is started
+#define FMOD_INIT_SOFTWARE_DISABLE 0x00000004
 #define FMOD_INIT_PS2_DISABLECORE0REVERB 0x00010000
 #define FMOD_INIT_PS2_DISABLECORE1REVERB 0x00020000
 #define FMOD_INIT_PS2_SWAPDMACHANNELS 0x00080000
@@ -45,6 +65,19 @@ struct FMOD_EVENTCATEGORY;
 struct FMOD_EVENTGROUP;
 struct FMOD_EVENT;
 struct FMOD_EVENT_LOADINFO;
+struct FMOD_SOUNDGROUP;
+
+enum FMOD_SOUND_TYPE { FMOD_SOUND_TYPE_UNKNOWN };
+enum FMOD_SPEAKERMAPTYPE { FMOD_SPEAKERMAPTYPE_DEFAULT };
+typedef unsigned int FMOD_TIMEUNIT;
+typedef unsigned int FMOD_MEMORY_TYPE;
+
+typedef void *(*FMOD_MEMORY_ALLOCCALLBACK)(unsigned int size, FMOD_MEMORY_TYPE type);
+typedef void *(*FMOD_MEMORY_REALLOCCALLBACK)(void *pMemory, unsigned int size, FMOD_MEMORY_TYPE type);
+typedef void (*FMOD_MEMORY_FREECALLBACK)(void *pMemory, FMOD_MEMORY_TYPE type);
+typedef FMOD_RESULT (*FMOD_SOUND_PCMREADCALLBACK)(FMOD_SOUND *pSound, void *pData, unsigned int sizeBytes);
+typedef FMOD_RESULT (*FMOD_SOUND_PCMSETPOSCALLBACK)(FMOD_SOUND *pSound, int subSound, unsigned int position, FMOD_TIMEUNIT positionType);
+typedef FMOD_RESULT (*FMOD_SOUND_NONBLOCKCALLBACK)(FMOD_SOUND *pSound, FMOD_RESULT result);
 
 typedef FMOD_RESULT (*FMOD_FILE_OPENCALLBACK)(const char *pName, int unicode, unsigned int *pFileSize, void **pHandle, void **pUserData);
 typedef FMOD_RESULT (*FMOD_FILE_CLOSECALLBACK)(void *pHandle, void *pUserData);
@@ -60,21 +93,32 @@ struct FMOD_CREATESOUNDEXINFO
     int defaultfrequency;                           // 0x10
     FMOD_SOUND_FORMAT format;                       // 0x14
     unsigned int decodebuffersize;                  // 0x18
-    char m_unknown1C[0x28];                         // our name
+    int initialsubsound;                            // 0x1C
+    int numsubsounds;                               // 0x20
+    int *inclusionlist;                             // 0x24
+    int inclusionlistnum;                           // 0x28
+    FMOD_SOUND_PCMREADCALLBACK pcmreadcallback;     // 0x2C
+    FMOD_SOUND_PCMSETPOSCALLBACK pcmsetposcallback; // 0x30
+    FMOD_SOUND_NONBLOCKCALLBACK nonblockcallback;   // 0x34
+    const char *dlsname;                            // 0x38
+    const char *encryptionkey;                      // 0x3C
+    int maxpolyphony;                               // 0x40
     void *userdata;                                 // 0x44
-    char m_unknown48[4];                            // our name
+    FMOD_SOUND_TYPE suggestedsoundtype;             // 0x48
     FMOD_FILE_OPENCALLBACK useropen;                // 0x4C
     FMOD_FILE_CLOSECALLBACK userclose;              // 0x50
     FMOD_FILE_READCALLBACK userread;                // 0x54
     FMOD_FILE_SEEKCALLBACK userseek;                // 0x58
-    char m_unknown5C[16];                           // our name
+    FMOD_SPEAKERMAPTYPE speakermap;                 // 0x5C
+    FMOD_SOUNDGROUP *initialsoundgroup;             // 0x60
+    unsigned int initialseekposition;               // 0x64
+    FMOD_TIMEUNIT initialseekpostype;               // 0x68
 };
-
-const char *FMOD_ErrorString(FMOD_RESULT result);
 
 extern "C"
 {
-FMOD_RESULT FMOD_Memory_Initialize(void *pPool, int poolLength, void *pAlloc, void *pRealloc, void *pFree, unsigned int flags);
+FMOD_RESULT FMOD_Memory_Initialize(void *pPool, int poolLength, FMOD_MEMORY_ALLOCCALLBACK pAlloc, FMOD_MEMORY_REALLOCCALLBACK pRealloc,
+                                   FMOD_MEMORY_FREECALLBACK pFree, FMOD_MEMORY_TYPE flags);
 FMOD_RESULT FMOD_Memory_GetStats(int *pCurrentAllocated, int *pMaxAllocated);
 
 FMOD_RESULT FMOD_System_SetFileSystem(FMOD_SYSTEM *pSystem, FMOD_FILE_OPENCALLBACK pOpen, FMOD_FILE_CLOSECALLBACK pClose,

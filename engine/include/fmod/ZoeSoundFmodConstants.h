@@ -14,8 +14,7 @@ static const int kSoundSystemBufferSize = 128;
 static const int kSoundSystemBufferNum = 4;
 static const int kPCMPlaybackMode = FMOD_2D | FMOD_SOFTWARE | FMOD_CREATESTREAM | FMOD_OPENRAW;
 static const int kVAGPlaybackMode = FMOD_2D | FMOD_HARDWARE | FMOD_CREATECOMPRESSEDSAMPLE;
-enum { kInitNoSoftwareMixer = 0x00000004 };         // our name: FMOD's flag that leaves out the software mixer
-static const int kSystemInitFlags = kInitNoSoftwareMixer | FMOD_INIT_PS2_DISABLECORE0REVERB
+static const int kSystemInitFlags = FMOD_INIT_SOFTWARE_DISABLE | FMOD_INIT_PS2_DISABLECORE0REVERB
     | FMOD_INIT_PS2_DISABLECORE1REVERB | FMOD_INIT_PS2_SWAPDMACHANNELS;
 }
 

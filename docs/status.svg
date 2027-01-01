@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="672" viewBox="0 0 1200 672">
 <rect width="1200" height="672" fill="#0d1117"/>
 <text x="12" y="26" font-size="13" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">Every listed function, in address order</text>
-<text x="12" y="50" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">9,469 of 14,756 listed functions matched (64.17%)</text>
+<text x="12" y="50" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">9,471 of 14,756 listed functions matched (64.18%)</text>
 <text x="426" y="26" font-size="13" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">Every source folder, sized by its functions</text>
 <rect x="736.1" y="16" width="11" height="11" fill="#2ea043"/><text x="751.1" y="26" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">matched</text>
 <rect x="817.2" y="16" width="11" height="11" fill="#a4a61d"/><text x="832.2" y="26" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">open</text>
@@ -45,9 +45,7 @@
 <rect x="12" y="186" width="36" height="3" fill="#2ea043"/>
 <rect x="48" y="186" width="364" height="3" fill="#a4a61d"/>
 <rect x="12" y="190" width="52" height="3" fill="#a4a61d"/>
-<rect x="64" y="190" width="16" height="3" fill="#2ea043"/>
-<rect x="80" y="190" width="4" height="3" fill="#a4a61d"/>
-<rect x="84" y="190" width="328" height="3" fill="#2ea043"/>
+<rect x="64" y="190" width="348" height="3" fill="#2ea043"/>
 <rect x="12" y="194" width="400" height="3" fill="#2ea043"/>
 <rect x="12" y="198" width="20" height="3" fill="#2ea043"/>
 <rect x="32" y="198" width="380" height="3" fill="#a4a61d"/>
@@ -68,7 +66,8 @@
 <rect x="12" y="258" width="400" height="3" fill="#a4a61d"/>
 <rect x="12" y="262" width="400" height="3" fill="#a4a61d"/>
 <rect x="12" y="266" width="400" height="3" fill="#a4a61d"/>
-<rect x="12" y="270" width="400" height="3" fill="#a4a61d"/>
+<rect x="12" y="270" width="396" height="3" fill="#a4a61d"/>
+<rect x="408" y="270" width="4" height="3" fill="#2ea043"/>
 <rect x="12" y="274" width="40" height="3" fill="#2ea043"/>
 <rect x="52" y="274" width="360" height="3" fill="#a4a61d"/>
 <rect x="12" y="278" width="400" height="3" fill="#a4a61d"/>
@@ -688,76 +687,76 @@
 <rect x="1072.5" y="227.5" width="115.5" height="161.0" fill="#2ea043"/>
 <rect x="1072.5" y="227.5" width="115.5" height="161.0" fill="none" stroke="#0d1117" stroke-width="2"/>
 <text x="1078.5" y="242.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">lua 608/608</text>
-<rect x="795.1" y="388.5" width="110.7" height="135.3" fill="#2ea043"/>
-<rect x="795.1" y="388.5" width="110.7" height="135.3" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="795.1" y="388.5" width="110.9" height="135.6" fill="#2ea043"/>
+<rect x="795.1" y="388.5" width="110.9" height="135.6" fill="none" stroke="#0d1117" stroke-width="2"/>
 <text x="801.1" y="403.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">engine</text>
-<rect x="795.1" y="539.0" width="110.7" height="119.0" fill="#2ea043"/>
-<rect x="795.1" y="523.8" width="110.7" height="15.2" fill="#a4a61d"/>
-<rect x="795.1" y="523.8" width="110.7" height="134.2" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="801.1" y="538.8" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">shared/sony</text>
-<rect x="905.8" y="388.8" width="93.1" height="110.6" fill="#2ea043"/>
-<rect x="905.8" y="388.5" width="93.1" height="0.3" fill="#a4a61d"/>
-<rect x="905.8" y="388.5" width="93.1" height="111.0" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="911.8" y="403.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">Profile</text>
-<rect x="905.8" y="499.4" width="93.1" height="83.4" fill="#2ea043"/>
-<rect x="905.8" y="499.4" width="93.1" height="83.4" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="911.8" y="514.4" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">audio</text>
-<rect x="905.8" y="583.2" width="93.1" height="74.8" fill="#2ea043"/>
-<rect x="905.8" y="582.8" width="93.1" height="0.3" fill="#a4a61d"/>
-<rect x="905.8" y="582.8" width="93.1" height="75.2" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="911.8" y="597.8" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">tinyxml</text>
-<rect x="998.9" y="388.5" width="98.8" height="68.7" fill="#2ea043"/>
-<rect x="998.9" y="388.5" width="98.8" height="68.7" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1004.9" y="403.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">anim</text>
-<rect x="1097.7" y="402.0" width="90.3" height="55.2" fill="#2ea043"/>
-<rect x="1097.7" y="388.5" width="90.3" height="13.5" fill="#a4a61d"/>
-<rect x="1097.7" y="388.5" width="90.3" height="68.7" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1103.7" y="403.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">newlib</text>
-<rect x="998.9" y="487.2" width="66.2" height="56.3" fill="#2ea043"/>
-<rect x="998.9" y="457.2" width="66.2" height="30.0" fill="#a4a61d"/>
-<rect x="998.9" y="457.2" width="66.2" height="86.3" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1004.9" y="472.2" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">vorbis</text>
-<rect x="1065.1" y="458.2" width="63.0" height="85.4" fill="#2ea043"/>
-<rect x="1065.1" y="457.2" width="63.0" height="1.0" fill="#a4a61d"/>
-<rect x="1065.1" y="457.2" width="63.0" height="86.3" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="1128.2" y="457.2" width="59.8" height="86.3" fill="#a4a61d"/>
-<rect x="1128.2" y="457.2" width="59.8" height="86.3" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="998.9" y="543.5" width="56.1" height="65.4" fill="#2ea043"/>
-<rect x="998.9" y="543.5" width="56.1" height="65.4" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1004.9" y="558.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">src</text>
-<rect x="998.9" y="617.7" width="56.1" height="40.3" fill="#2ea043"/>
-<rect x="998.9" y="608.9" width="56.1" height="8.7" fill="#a4a61d"/>
-<rect x="998.9" y="608.9" width="56.1" height="49.1" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1004.9" y="623.9" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">gcc32</text>
-<rect x="1055.0" y="543.5" width="42.2" height="60.1" fill="#2ea043"/>
-<rect x="1055.0" y="543.5" width="42.2" height="60.1" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="1055.0" y="603.7" width="42.2" height="54.3" fill="#2ea043"/>
-<rect x="1055.0" y="603.7" width="42.2" height="54.3" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1061.0" y="618.7" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">ui</text>
-<rect x="1097.2" y="543.5" width="50.4" height="39.4" fill="#2ea043"/>
-<rect x="1097.2" y="543.5" width="50.4" height="39.4" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1103.2" y="558.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">video</text>
-<rect x="1147.6" y="546.6" width="40.4" height="36.4" fill="#2ea043"/>
-<rect x="1147.6" y="543.5" width="40.4" height="3.0" fill="#a4a61d"/>
-<rect x="1147.6" y="543.5" width="40.4" height="39.4" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1153.6" y="558.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">ogg</text>
-<rect x="1097.2" y="582.9" width="38.7" height="38.7" fill="#2ea043"/>
-<rect x="1097.2" y="582.9" width="38.7" height="38.7" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="1097.2" y="621.6" width="38.7" height="36.4" fill="#2ea043"/>
-<rect x="1097.2" y="621.6" width="38.7" height="36.4" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="1135.9" y="582.9" width="28.3" height="41.1" fill="#2ea043"/>
-<rect x="1135.9" y="582.9" width="28.3" height="41.1" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1141.9" y="595.9" font-size="9" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">gfx</text>
-<rect x="1164.2" y="582.9" width="23.8" height="41.1" fill="#2ea043"/>
-<rect x="1164.2" y="582.9" width="23.8" height="41.1" fill="none" stroke="#0d1117" stroke-width="2"/>
-<text x="1170.2" y="597.9" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif"></text>
-<rect x="1135.9" y="624.0" width="26.1" height="34.0" fill="#2ea043"/>
-<rect x="1135.9" y="624.0" width="26.1" height="34.0" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="1161.9" y="624.0" width="26.1" height="17.6" fill="#2ea043"/>
-<rect x="1161.9" y="624.0" width="26.1" height="17.6" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="1161.9" y="644.1" width="24.2" height="13.9" fill="#2ea043"/>
-<rect x="1161.9" y="641.6" width="24.2" height="2.5" fill="#a4a61d"/>
-<rect x="1161.9" y="641.6" width="24.2" height="16.4" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="795.1" y="539.2" width="110.9" height="118.8" fill="#2ea043"/>
+<rect x="795.1" y="524.1" width="110.9" height="15.2" fill="#a4a61d"/>
+<rect x="795.1" y="524.1" width="110.9" height="133.9" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="801.1" y="539.1" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">shared/sony</text>
+<rect x="906.0" y="388.8" width="93.1" height="110.6" fill="#2ea043"/>
+<rect x="906.0" y="388.5" width="93.1" height="0.3" fill="#a4a61d"/>
+<rect x="906.0" y="388.5" width="93.1" height="111.0" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="912.0" y="403.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">Profile</text>
+<rect x="906.0" y="499.4" width="93.1" height="83.4" fill="#2ea043"/>
+<rect x="906.0" y="499.4" width="93.1" height="83.4" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="912.0" y="514.4" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">audio</text>
+<rect x="906.0" y="583.2" width="93.1" height="74.8" fill="#2ea043"/>
+<rect x="906.0" y="582.8" width="93.1" height="0.3" fill="#a4a61d"/>
+<rect x="906.0" y="582.8" width="93.1" height="75.2" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="912.0" y="597.8" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">tinyxml</text>
+<rect x="999.1" y="388.5" width="98.7" height="68.8" fill="#2ea043"/>
+<rect x="999.1" y="388.5" width="98.7" height="68.8" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1005.1" y="403.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">anim</text>
+<rect x="1097.8" y="402.0" width="90.2" height="55.2" fill="#2ea043"/>
+<rect x="1097.8" y="388.5" width="90.2" height="13.6" fill="#a4a61d"/>
+<rect x="1097.8" y="388.5" width="90.2" height="68.8" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1103.8" y="403.5" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">newlib</text>
+<rect x="999.1" y="487.2" width="66.4" height="56.2" fill="#2ea043"/>
+<rect x="999.1" y="457.3" width="66.4" height="29.9" fill="#a4a61d"/>
+<rect x="999.1" y="457.3" width="66.4" height="86.1" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1005.1" y="472.3" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">vorbis</text>
+<rect x="1065.5" y="458.3" width="63.2" height="85.1" fill="#2ea043"/>
+<rect x="1065.5" y="457.3" width="63.2" height="1.0" fill="#a4a61d"/>
+<rect x="1065.5" y="457.3" width="63.2" height="86.1" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="1128.7" y="457.3" width="59.3" height="86.1" fill="#a4a61d"/>
+<rect x="1128.7" y="457.3" width="59.3" height="86.1" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="999.1" y="543.4" width="56.0" height="65.5" fill="#2ea043"/>
+<rect x="999.1" y="543.4" width="56.0" height="65.5" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1005.1" y="558.4" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">src</text>
+<rect x="999.1" y="617.6" width="56.0" height="40.4" fill="#2ea043"/>
+<rect x="999.1" y="608.9" width="56.0" height="8.7" fill="#a4a61d"/>
+<rect x="999.1" y="608.9" width="56.0" height="49.1" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1005.1" y="623.9" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">gcc32</text>
+<rect x="1055.2" y="543.4" width="42.1" height="60.2" fill="#2ea043"/>
+<rect x="1055.2" y="543.4" width="42.1" height="60.2" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="1055.2" y="603.6" width="42.1" height="54.4" fill="#2ea043"/>
+<rect x="1055.2" y="603.6" width="42.1" height="54.4" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1061.2" y="618.6" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">ui</text>
+<rect x="1097.3" y="543.4" width="50.4" height="39.4" fill="#2ea043"/>
+<rect x="1097.3" y="543.4" width="50.4" height="39.4" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1103.3" y="558.4" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">video</text>
+<rect x="1147.7" y="546.4" width="40.3" height="36.4" fill="#2ea043"/>
+<rect x="1147.7" y="543.4" width="40.3" height="3.0" fill="#a4a61d"/>
+<rect x="1147.7" y="543.4" width="40.3" height="39.4" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1153.7" y="558.4" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">ogg</text>
+<rect x="1097.3" y="582.8" width="38.6" height="38.8" fill="#2ea043"/>
+<rect x="1097.3" y="582.8" width="38.6" height="38.8" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="1097.3" y="621.6" width="38.6" height="36.4" fill="#2ea043"/>
+<rect x="1097.3" y="621.6" width="38.6" height="36.4" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="1135.9" y="582.8" width="28.3" height="41.1" fill="#2ea043"/>
+<rect x="1135.9" y="582.8" width="28.3" height="41.1" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1141.9" y="595.8" font-size="9" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">gfx</text>
+<rect x="1164.2" y="582.8" width="23.8" height="41.1" fill="#2ea043"/>
+<rect x="1164.2" y="582.8" width="23.8" height="41.1" fill="none" stroke="#0d1117" stroke-width="2"/>
+<text x="1170.2" y="597.8" font-size="11" font-weight="bold" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif"></text>
+<rect x="1135.9" y="623.9" width="26.0" height="34.1" fill="#2ea043"/>
+<rect x="1135.9" y="623.9" width="26.0" height="34.1" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="1162.0" y="623.9" width="26.0" height="17.6" fill="#2ea043"/>
+<rect x="1162.0" y="623.9" width="26.0" height="17.6" fill="none" stroke="#0d1117" stroke-width="2"/>
+<rect x="1162.0" y="644.1" width="24.2" height="13.9" fill="#2ea043"/>
+<rect x="1162.0" y="641.6" width="24.2" height="2.5" fill="#a4a61d"/>
+<rect x="1162.0" y="641.6" width="24.2" height="16.4" fill="none" stroke="#0d1117" stroke-width="2"/>
 <rect x="1186.1" y="641.6" width="1.9" height="16.4" fill="#2ea043"/>
 <rect x="1186.1" y="641.6" width="1.9" height="16.4" fill="none" stroke="#0d1117" stroke-width="1"/>
 </svg>

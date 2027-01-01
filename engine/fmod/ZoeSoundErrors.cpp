@@ -5,6 +5,7 @@
 #include "fmod/ZoeSoundFmodConstants.h"
 #include "ZoeSoundConstants.h"
 #include "fmod_event_calls.h"
+#include "fmod_errors.h"
 #include "fmod/ZoeSoundErrors.h"
 
 namespace ZoeSound
