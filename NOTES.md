@@ -109,7 +109,7 @@ Forms that `AGENTS.md` would not allow, kept because the original's instructions
 
 | optimised code that is not matched | functions | bytes |
 |---|---:|---:|
-| FMOD | 3,155 | 681,624 |
+| FMOD | 2,219 | 619,416 |
 | The studio's engine (the optimised part) | 809 | 103,608 |
 | C++ library | 450 | 102,140 |
 | Bink | 213 | 86,528 |
@@ -121,9 +121,21 @@ Forms that `AGENTS.md` would not allow, kept because the original's instructions
 | Logitech's microphone library | 25 | 7,648 |
 | SingStar microphone code, by inference | 40 | 5,572 |
 | Freeverb, by inference | 32 | 5,180 |
-| **Together** | **5,274** | **1,195,524** |
+| **Together** | **4,338** | **1,133,316** |
 
 The libraries were told apart by names and by their neighbours in the executable, which does not prove each function's origin.
+
+## FMOD
+
+`named/fmod/` holds FMOD Ex 4.16, as far as it is written: 936 of 3,157 functions match, 62,208 of 684,632 bytes. `tools/fmod.py` compiles and compares it, `config/fmod.csv` lists every function with the original's file.
+
+- **Written:** the public methods and C functions of all classes, the raw decoder, strings, file kinds and memory pools in part, and short functions of the main classes. Of the large functions hardly any.
+- **Options:** `-O3 -G0` for every file. Of 55 functions tried in 10 files, 50 match with `-O3`, 7 with `-O2`; no other option alone does better. Exceptions and type information were on.
+- **Members** of the main classes are worked out from the instructions. `tools/fmod_layout.py` lets the compiler check their offsets and the sizes of the classes, `tools/fmod_trace.py` shows what each function does with an offset. Matching bytes don't prove a name: most are ours.
+- **Virtual functions** of `EventI`, `EventGroupI`, `EventSystemI` and `ChannelReal` are declared from the executable's tables. Their return types are `FMOD_RESULT` unless a caller shows another.
+- **Constants** come from the executable's texts and uses, or were checked against the public headers of FMOD Ex 4.13. A few values can have changed until 4.16.
+- **Open** functions that are written have `// OPEN:` with what differs.
+- **Still missing:** `tools/rules.py` reports 426 findings in `named/fmod/`: 385 functions without a description and 41 lines over 160 columns.
 
 ## The engine
 

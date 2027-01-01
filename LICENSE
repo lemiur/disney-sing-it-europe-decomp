@@ -24,7 +24,7 @@ The dedication does not cover, and grants no rights in:
 - the pictures in docs/readme/, docs/status.svg and tools/status_chart.py, and the layout of README.md: design
   and script are by another author;
 - the originals of the libraries that parts of engine/ and named/ were reconstructed from or call (Sony's
-  libraries, FMOD, Bink), which belong to their owners;
+  libraries, FMOD, Bink), which belong to their owners; named/fmod/ is such a reconstruction;
 - Disney Sing It itself, its program, texts, pictures, sounds and trademarks, which belong to their owners; the
   texts and tables of the game that stand in the source are part of it.
 

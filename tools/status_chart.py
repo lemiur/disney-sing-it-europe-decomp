@@ -7,9 +7,10 @@ It needs neither the game nor a compiler, only the lists in config/:
   compiler  what the compiler wrote into the game's files (config/functions.csv) and what it made from templates and headers
             (config/emitted.csv, which tools/emitted.py writes)
   library   config/named.csv, which tools/named.py writes, and the library functions that only config/emitted.csv has
+            and FMOD's written functions: config/fmod.csv, which tools/fmod.py writes
   unwritten config/left_out.csv, the functions that stand in none of these lists: nobody has written them yet. Nearly all were built with
             optimisation
-tools/compare.py, named.py and emitted.py prove the states, on a computer that has the game.
+tools/compare.py, named.py, fmod.py and emitted.py prove the states, on a computer that has the game.
 Left in the map: every listed function in address order. Right: the folders of the source, each sized by its functions and filled from the
 bottom with its matched share.
 --check changes nothing and ends with exit code 1 if a file is out of date."""
@@ -66,6 +67,9 @@ def functions():
     for r in table('named.csv'):
         right = 100 if r['state'] == 'match' else min(99.99, float(r['right'] or 0))
         add('library', r['file'] or 'named/(not written)', r['name'], r['address'], r['size'], right)
+    for r in table('fmod.csv'):
+        if r['state']:                                       # the others are not written yet: config/left_out.csv has them
+            add('library', r['file'], r['name'], r['address'], r['size'], 100 if r['state'] == 'match' else min(99.99, float(r['right'] or 0)))
     for r in table('emitted.csv'):
         if r['state'] == 'optimised':
             continue

@@ -1,6 +1,7 @@
-"""rules FILE|NAME...: check the source rules of AGENTS.md in src/ (or HH_SRC), engine/ and engine/include/. A line with [match] must go; [note] is advice.
+"""rules FILE|NAME...: check the source rules of AGENTS.md in src/ (or HH_SRC), engine/, engine/include/ and named/fmod/. A line with [match] must go; [note] is advice.
 
 It reads the text with simple patterns, not with a parser of C++: it can miss a broken rule. What it can't judge is whether a name or a comment is right.
+named/fmod/ has no records of the original, so no local is judged there (R21); its headers may have macros and declarations.
 config/accepted.csv has the odd forms that the original's instructions call for, with the evidence. Each of its lines takes away one finding of that rule in that
 function; a second one in the same function is reported."""
 import csv
@@ -10,6 +11,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build
+import named
 import names
 import world
 
@@ -78,7 +80,10 @@ def check(path, text, recorded, only=None, excused=None):
         code = re.sub(r"//.*", "", bare)
         for pattern, rule, why in FORBIDDEN:
             # engine/include/ is an include folder, as include/ is: its include guards, macros and declarations belong there
-            if rule and not (rule in ("R7", "R8") and path.startswith("engine/include/")) and re.search(pattern, bare if rule == "R13" else code):
+            # engine/include/ and named/'s headers are headers: their include guards, macros and declarations belong there
+            header = path.startswith("engine/include/") or path.startswith("named/") and path.endswith((".h", ".hpp"))
+            c_interface = path.startswith("named/") and re.match(r'extern "C" .*\)$', line)  # a definition, not a declaration
+            if rule and not (rule in ("R7", "R8") and header) and not (rule == "R8" and c_interface) and re.search(pattern, bare if rule == "R13" else code):
                 say(n, rule, why)
         if len(line) > 160:
             say(n, "R16", f"{len(line)} columns: 160 at most")
@@ -163,19 +168,21 @@ def main():
     if args[:1] == ["--only"]:                               # NAME,NAME: only what stands in these functions or between functions
         only = {names.plain(w.text.get(n, n)) for n in args[1].split(",")}
         args = args[2:]
-    files = args or build.sources() + ["engine/include/" + f for f in build.walk(os.path.join(build.ENGINE, "include"), (".h",))]
+    files = args or build.sources() + ["engine/include/" + f for f in build.walk(os.path.join(build.ENGINE, "include"), (".h",))] + named.files_below("named/fmod", (".cpp", ".h", ".hpp"))
     must = notes = 0
     for a in files:
-        if not a.endswith((".cpp", ".c", ".h")):
+        a = a.replace("\\", "/")
+        if not a.endswith((".cpp", ".c", ".h", ".hpp")):
             with open(os.path.join(names.ROOT, "config", "functions.csv"), encoding="utf-8", newline="") as f:
                 a = next((r["header"] or r["file"] for r in csv.DictReader(f) if a in (r["name"], names.plain(w.text.get(r["name"], r["name"])))), a)
-        path = build.path(a)
+        ours = a.startswith("named/")
+        path = os.path.join(names.ROOT, a) if ours else build.path(a)
         if not os.path.exists(path):
             print(f"{a} is not in {build.SRC}")
             must += 1
             continue
         with open(path, encoding="utf-8") as f:
-            found = check(a, f.read(), recorded, only, excused)
+            found = check(a, f.read(), {} if ours else recorded, only, excused)
         for x in found:
             print(x)
         must += sum("[match]" in x for x in found)

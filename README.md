@@ -30,7 +30,7 @@
 
 **All code that was built without optimisation is done but for [11 functions](#open-functions): 7,011 of 7,022 functions, 2,179,856 of 2,182,120 bytes.** Of the game's own code 2,419 of 2,420 functions match (822,860 of 823,384 bytes). The engine's unoptimised code is complete: 492 of 492 functions, 79,696 bytes.
 
-**The program is not finished.** FMOD, Bink, most of Sony's code and the optimised part of the engine aren't written. Optimised code that is not matched comes to 5,274 functions, 1,195,524 bytes, of which FMOD has 3,155 (681,624), Bink 213 (86,528), Sony's libraries and shell 363 (85,856) and the engine 809 (103,608): see [what is not done](#not-done).
+**The program is not finished.** FMOD is under way: 936 of its 3,157 functions match (62,208 of 684,632 bytes), its public interface above all. Bink, most of Sony's code and the optimised part of the engine aren't written. Optimised code that is not matched comes to 4,338 functions, 1,133,316 bytes, of which FMOD has 2,219 (619,416), Bink 213 (86,528), Sony's libraries and shell 363 (85,856) and the engine 809 (103,608): see [what is not done](#not-done).
 
 You need your own copy of the game. Run the commands below from the root of the project.
 
@@ -53,7 +53,7 @@ You need your own copy of the game. Run the commands below from the root of the 
 
 3. You need Python 3 with the package `capstone`. Run `python tools/extract.py`: it writes the generated headers and lists, and the class sizes. Then `python tools/build.py --types`: every class must have its original size.
 4. `python tools/compare.py` compares the game and the engine. It must end with `2419 of 2420 functions match, 822860 of 823384 bytes; 1 differences` and exit code 1, because one function is open.
-5. For the libraries, add the tools below, then run `python tools/named.py` (`3486 of 4111 functions match, 1,204,808 of 1,407,916 bytes`) and `python tools/emitted.py` (`2917 of 2927 functions match, 412,740 of 414,480 bytes`). Both end with exit code 1 while functions are open.
+5. For the libraries, add the tools below, then run `python tools/named.py` (`3486 of 4111 functions match, 1,204,808 of 1,407,916 bytes`) and `python tools/emitted.py` (`2917 of 2927 functions match, 412,740 of 414,480 bytes`). Both end with exit code 1 while functions are open. `python tools/fmod.py` compares FMOD (`936 of 3157 functions match, 62,208 of 684,632 bytes`).
 
 <details>
 <summary><b>Library tools and SHA-1 checksums</b></summary>
@@ -102,13 +102,13 @@ A function counts as matched when it has the same instructions as the original a
 
 <img src="docs/status.svg" alt="Listed functions by address and by source folder" width="780">
 
-<!-- status:figures -->Game code: 2,419 of 2,420 functions (99.96%), 822,860 of 823,384 bytes (99.94%). Engine, without optimisation: 492 of 492 functions (100%), 79,696 of 79,696 bytes (100%). From templates and headers: 3,072 of 3,073 functions (99.97%), 433,632 of 434,792 bytes (99.73%). Libraries: 3,488 of 4,115 functions (84.76%), 1,207,816 of 1,411,024 bytes (85.60%). Not written yet: 0 of 4,656 functions (0.00%), 0 of 992,896 bytes (0.00%).
+<!-- status:figures -->Game code: 2,419 of 2,420 functions (99.96%), 822,860 of 823,384 bytes (99.94%). Engine, without optimisation: 492 of 492 functions (100%), 79,696 of 79,696 bytes (100%). From templates and headers: 3,072 of 3,073 functions (99.97%), 433,632 of 434,792 bytes (99.73%). Libraries: 4,424 of 5,059 functions (87.45%), 1,270,024 of 1,474,352 bytes (86.14%). Not written yet: 0 of 3,712 functions (0.00%), 0 of 929,568 bytes (0.00%).
 
-Green means matched and yellow-green means open. The map and `tools/progress_report.py` cover the whole program: the game's code, the engine's unoptimised code, what the compiler made from templates and headers, the libraries that have source here, and **the code that nobody has written yet**, 4,656 functions of 992,896 bytes, nearly all of it optimised. In all, 9,471 of 14,756 functions match (64.18%), 2,544,004 of 3,741,792 bytes (67.99%).
+Green means matched and yellow-green means open. The map and `tools/progress_report.py` cover the whole program: the game's code, the engine's unoptimised code, what the compiler made from templates and headers, the libraries that have source here, and **the code that nobody has written yet**, 3,712 functions of 929,568 bytes, nearly all of it optimised. In all, 10,407 of 14,756 functions match (70.53%), 2,606,212 of 3,741,792 bytes (69.65%).
 
-These groups are cut differently from the tools' output. `named.py` counts 4,111 library functions. The 4,115 here have 4 more that only `emitted.py` lists: 2 of FMOD, which match, and 2 of the SingStar microphone code, which are open. "From templates and headers" is the 157 functions and the 2,927 of `emitted.py`, without 11 library functions (9 of them open), which count under the libraries.
+These groups are cut differently from the tools' output. `named.py` counts 4,111 library functions. The 5,059 here have FMOD's 944 written functions besides (`config/fmod.csv`), and 4 more that only `emitted.py` lists: 2 of FMOD, which match, and 2 of the SingStar microphone code, which are open. "From templates and headers" is the 157 functions and the 2,927 of `emitted.py`, without 11 library functions (9 of them open), which count under the libraries.
 
-The report runs without the game and the compilers, from the lists in `config/`. `tools/compare.py`, `named.py` and `emitted.py` prove them. No file of `src/` links as a whole into the original's bytes yet (`tools/link.py`), so the report marks none as complete.
+The report runs without the game and the compilers, from the lists in `config/`. `tools/compare.py`, `named.py`, `fmod.py` and `emitted.py` prove them. No file of `src/` links as a whole into the original's bytes yet (`tools/link.py`), so the report marks none as complete.
 
 </details>
 <details>
@@ -141,11 +141,11 @@ The 11 that are open:
 
 <a id="not-done"></a>
 
-Code built with optimisation, apart from the library functions that `named.py` matches.
+Code built with optimisation, apart from the library functions that `named.py` and `fmod.py` match.
 
 | optimised code that is not matched | functions | bytes |
 |---|---:|---:|
-| FMOD | 3,155 | 681,624 |
+| FMOD | 2,219 | 619,416 |
 | The studio's engine (the optimised part) | 809 | 103,608 |
 | C++ library | 450 | 102,140 |
 | Bink | 213 | 86,528 |
@@ -157,7 +157,7 @@ Code built with optimisation, apart from the library functions that `named.py` m
 | Logitech's microphone library | 25 | 7,648 |
 | SingStar microphone code, by inference | 40 | 5,572 |
 | Freeverb, by inference | 32 | 5,180 |
-| **Together** | **5,274** | **1,195,524** |
+| **Together** | **4,338** | **1,133,316** |
 
 The libraries were told apart by names and by their neighbours in the executable, which does not prove each function's origin.
 
@@ -170,6 +170,7 @@ The libraries were told apart by names and by their neighbours in the executable
 - **The game** (`src/`): classes, functions, variables and file names come from the debug records in the executable.
 - **The engine** (`engine/`): the memory card files have full records, so their names are the original's. The sound files have none: their class layouts come from the code, names from assertion texts and local symbols are the original's, and the others are ours (many marked `// our name`).
 - **FMOD and Sony:** names of functions, types, structure members and constants are those of FMOD Ex's and Sony's public interfaces. The declarations that hold them were written for this project. FMOD's names were checked against the public headers of FMOD Ex 4.13, except those of its event system and its SPU2 functions, which those headers don't have, and one result; the game has 4.16. Sony's were not compared with its headers.
+- **Inside FMOD** (`named/fmod/src/`): classes, functions, parameter types and source files have the original's names, from the executable's symbols. Most members, locals and headers are named by us; a member that a public getter or setter returns has its name from there.
 - **Ours:** some members of `glScene` classes (`config/fixes.json`), and the parameter names and most types of the C functions in `include/library.h`.
 
 [NOTES.md](NOTES.md) has the evidence.
@@ -184,7 +185,7 @@ The project's own work is dedicated to the public domain under CC0 1.0, but not 
 
 `named/` holds the libraries. `config/named.csv` lists their functions, `config/named.json` the compiler and options of each object. `named.py` must end with `3486 of 4111 functions match, 1,204,808 of 1,407,916 bytes`.
 
-Except for `named/shared/sony/`, the libraries are other people's work under their own licences. Each file keeps the notice it came with, and a file that was changed says so ([NOTES.md](NOTES.md) names the exceptions in `named/shared/newlib`).
+Except for `named/shared/sony/` and `named/fmod/`, the libraries are other people's work under their own licences. Each file keeps the notice it came with, and a file that was changed says so ([NOTES.md](NOTES.md) names the exceptions in `named/shared/newlib`).
 
 | Folder | Library | Licence |
 |---|---|---|
@@ -198,7 +199,7 @@ Except for `named/shared/sony/`, the libraries are other people's work under the
 | `named/newlib` | newlib 1.8.2 | the notices in [COPYING.NEWLIB](named/newlib/COPYING.NEWLIB) |
 | `named/shared/newlib` | newlib, with a few headers of GCC | [COPYING.NEWLIB](named/shared/newlib/COPYING.NEWLIB); GCC's headers [COPYING.GCC](named/shared/newlib/COPYING.GCC) |
 
-`named/shared/sony/` has reconstructions of Sony's library functions, written for this and other projects. It isn't Sony's source text.
+`named/shared/sony/` has reconstructions of Sony's library functions, written for this and other projects. It isn't Sony's source text. `named/fmod/` is a reconstruction of FMOD Ex 4.16 from the executable. It isn't FMOD's source text, and none of its own header files are here; `config/fmod.csv` lists its functions. FMOD belongs to Firelight Technologies.
 
 </details>
 <details>
@@ -210,7 +211,7 @@ Except for `named/shared/sony/`, the libraries are other people's work under the
 | Flags of the game | `-O0 -g -fno-access-control`, assembler `-g -mdebug` |
 | Flags of the sound files (`engine/Zoe*`, `engine/fmod/`) | `-O0 -G8 -fno-access-control`, assembler `-mdebug` |
 
-`config/toolchain.json` has them. `-fno-access-control` is ours and changes no code: the records don't show the original's `friend` declarations. Each library has its own in `config/named.json`.
+`config/toolchain.json` has them. `-fno-access-control` is ours and changes no code: the records don't show the original's `friend` declarations. Each library has its own in `config/named.json`, FMOD in `config/fmod.json` (`-O3 -G0`).
 
 </details>
 <details>
@@ -223,7 +224,7 @@ Except for `named/shared/sony/`, the libraries are other people's work under the
 | `named/` | the library code |
 | `include/types.h`, `functions.h`, `globals.h`, `engine.h`, `constants.h` | generated from the debug records; don't edit |
 | `include/library.h`, `stl.h`, `game.h`, `base.h` | written by hand |
-| `config/functions.csv`, `engine.csv`, `emitted.csv`, `named.csv`, `open.csv` | the lists that the report is made from |
+| `config/functions.csv`, `engine.csv`, `emitted.csv`, `named.csv`, `fmod.csv`, `open.csv` | the lists that the report is made from |
 | `config/accepted.csv` | odd forms that the original's instructions call for, with the evidence |
 | `config/left_out.csv` | every function outside the game's own source, and what it belonged to |
 | `tools/` | extraction, comparison and checks ([NOTES.md](NOTES.md)) |
