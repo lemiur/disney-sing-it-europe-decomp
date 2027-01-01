@@ -1,21 +1,32 @@
-The project's own work in this repository (the reconstructed source under src/, engine/, include/ and named/,
-the tools under tools/, and the configuration and documentation) is dedicated to the public domain under CC0
-1.0 Universal, whose legal code follows below. The dedication applies to the extent the contributors hold
-rights in that work.
+Not every file of this repository is in the public domain. Before you take single files, see the list below:
+some are under other licences, among them the GNU General Public License.
 
-It does not cover, and grants no rights in:
+The project's own work (the reconstructed source under src/, engine/, include/ and named/, the tools under
+tools/, and the configuration and documentation), without what the list names, is dedicated to the public
+domain under CC0 1.0 Universal, whose legal code follows below. The dedication covers only the rights that the
+author of this work holds in it. It gives no rights in the game or in the libraries that the source was
+reconstructed from, and doesn't say that none are needed.
+
+The dedication does not cover, and grants no rights in:
 - the C library (newlib) in named/newlib/ and named/shared/newlib/, with some of GCC's files in the latter: their
   authors' licences, in COPYING.NEWLIB and COPYING.GCC there (GCC's files: the GNU General Public License,
-  version 2 or later, most files with GCC's exception for linking);
+  version 2 or later; those that have GCC's exception for linking say so themselves);
+- the functions for strings and memory in the libc/ folders of named/shared/sony/, which follow newlib's: the
+  licences in named/newlib/COPYING.NEWLIB;
 - FFTW 3.1.2 in named/fftw/: the GNU General Public License, version 2 or later, in COPYING there;
 - Lua 5.1.2 in named/lua/ (MIT, COPYRIGHT there), TinyXML 2.5.3 in named/tinyxml/ (zlib licence, readme.txt
   there), libogg and libvorbis in named/ogg/ and named/vorbis/ (BSD, COPYING there);
 - GCC's library and headers in named/gcc32/ and named/libstdcpp/: the GNU General Public License, version 2 or
-  later, most files with GCC's exception for linking, in COPYING there;
+  later, in COPYING there; those files that have GCC's exception for linking say so themselves;
+- src/video/BinkPS2Textures/binktextures.h, which was reconstructed from the executable and follows sample code
+  of Bink's makers, as far as we can tell: they may have rights in it;
 - any other file or function with an author's notice of its own: that notice holds;
 - the pictures in docs/readme/, docs/status.svg and tools/status_chart.py, and the layout of README.md: design
   and script are by another author;
-- Disney Sing It itself, its program, texts, pictures, sounds and trademarks, which belong to their owners.
+- the originals of the libraries that parts of engine/ and named/ were reconstructed from or call (Sony's
+  libraries, FMOD, Bink), which belong to their owners;
+- Disney Sing It itself, its program, texts, pictures, sounds and trademarks, which belong to their owners; the
+  texts and tables of the game that stand in the source are part of it.
 
 --------------------------------------------------------------------------------
 

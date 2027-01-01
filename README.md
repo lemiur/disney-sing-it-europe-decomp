@@ -180,7 +180,7 @@ The libraries were told apart by names and by their neighbours in the executable
 
 <a id="licences"></a>
 
-The project's own work is dedicated to the public domain under CC0 1.0. [LICENSE](LICENSE) has the text and names what it doesn't cover: the libraries below, the pictures of this page, and the game itself.
+The project's own work is dedicated to the public domain under CC0 1.0, but not every file is covered. [LICENSE](LICENSE) has the text and names the exceptions: the libraries below, a few other files, the pictures of this page, and the game itself.
 
 `named/` holds the libraries. `config/named.csv` lists their functions, `config/named.json` the compiler and options of each object. `named.py` must end with `3486 of 4111 functions match, 1,204,808 of 1,407,916 bytes`.
 
